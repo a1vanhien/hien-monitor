@@ -35,6 +35,10 @@ vanhiendev/
 .tmp-*
 cookies.txt
 
+# Local screenshots / scratch captures
+app2*.png
+now*.png
+
 # Editor / OS
 .DS_Store
 Thumbs.db
