@@ -12,9 +12,22 @@
  *
  * Dùng:  node tools/check-google-oauth.js
  *        node tools/check-google-oauth.js --minutes 30
+ *        node tools/check-google-oauth.js --client-id <client-id>
+ *
+ * Client ID đọc từ biến môi trường `GOOGLE_CLIENT_ID` nếu có, nếu không thì
+ * dùng giá trị mặc định (client production).
  */
 
-const CLIENT_ID = "1041350215326-poc7ojnaj413jv3f2j0f05dv80ogmkns.apps.googleusercontent.com";
+const crypto = require("crypto");
+const DEFAULT_CLIENT_ID =
+  "927619596270-012vh2hj7e5vtacil16uu74lrgivb979.apps.googleusercontent.com";
+
+const args = process.argv.slice(2);
+const clientIdArg = args.indexOf("--client-id");
+const CLIENT_ID =
+  (clientIdArg > -1 ? args[clientIdArg + 1] : null) ??
+  process.env.GOOGLE_CLIENT_ID ??
+  DEFAULT_CLIENT_ID;
 
 /** Các URI cần kiểm tra — URI production là URI quan trọng nhất. */
 const URIS = [
@@ -22,7 +35,6 @@ const URIS = [
   "http://localhost:3000/api/auth/callback/google",
 ];
 
-const args = process.argv.slice(2);
 const minutesArg = args.indexOf("--minutes");
 const MINUTES = minutesArg > -1 ? Number(args[minutesArg + 1]) : 15;
 const INTERVAL_MS = 30_000;
@@ -37,12 +49,20 @@ const UA =
  * @returns {Promise<"ok" | "mismatch" | "invalid">}
  */
 async function probe(uri) {
+  // PKCE S256 bắt buộc phải có challenge dài đúng 43 ký tự base64url,
+  // nếu không Google trả về `invalid_request` chứ không phải `redirect_uri_mismatch`.
+  const codeChallenge = crypto
+    .createHash("sha256")
+    .update("probe-please")
+    .digest("base64url");
+
   const url =
     "https://accounts.google.com/o/oauth2/v2/auth" +
     `?response_type=code&client_id=${encodeURIComponent(CLIENT_ID)}` +
     `&state=probe&scope=email+profile+openid` +
     `&redirect_uri=${encodeURIComponent(uri)}` +
-    `&prompt=select_account&code_challenge_method=S256&code_challenge=probe`;
+    `&prompt=select_account&code_challenge_method=S256` +
+    `&code_challenge=${encodeURIComponent(codeChallenge)}`;
 
   const response = await fetch(url, {
     redirect: "follow",
@@ -66,6 +86,7 @@ async function main() {
   const deadline = Date.now() + MINUTES * 60_000;
   let allOk = false;
 
+  console.log(`Client ID: ${CLIENT_ID}`);
   console.log(`Do ${URIS.length} URI, moi ${INTERVAL_MS / 1000}s, toi da ${MINUTES} phut.\n`);
 
   while (Date.now() < deadline) {
@@ -81,15 +102,19 @@ async function main() {
     }
     console.log("");
 
-    allOk = results.every((r) => r.result === "ok");
-    if (allOk) break;
+    // Chỉ URI production là điều kiện bắt buộc — URI localhost là tuỳ chọn
+    // (dùng cho việc phát triển local).
+    const productionOk = results.find((r) =>
+      r.uri.startsWith("https://vanhiendev.ap.vn"),
+    )?.result === "ok";
+
+    if (productionOk) {
+      console.log("[OK] URI production da duoc Google chap nhan.");
+      console.log("    Dang nhap Google se chay duoc.");
+      process.exit(0);
+    }
 
     await new Promise((r) => setTimeout(r, INTERVAL_MS));
-  }
-
-  if (allOk) {
-    console.log("[OK] Tat ca URI da duoc Google chap nhan. Dang nhap Google se chay duoc.");
-    process.exit(0);
   }
 
   console.log("[X] Het thoi gian cho — Google van chua chap nhan URI production.");
