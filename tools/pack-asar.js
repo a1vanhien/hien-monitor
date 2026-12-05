@@ -42,6 +42,8 @@ async function main() {
     ['renderer.index.js', 'out/renderer/assets/index-d8fd45-X.js'],
     // Module tự sửa tham số hình học (main/index.js require tương đối)
     ['tu-sua-tham-so.js', 'out/main/tu-sua-tham-so.js'],
+    // Module tự sửa biến chưa khai báo (ReferenceError)
+    ['tu-sua-bien-chua-khai-bao.js', 'out/main/tu-sua-bien-chua-khai-bao.js'],
   ];
   for (const [src, dst] of mapping) {
     const p = path.join(RECOVERED, src);

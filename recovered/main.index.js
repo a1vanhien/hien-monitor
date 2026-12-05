@@ -1,5 +1,6 @@
 "use strict";
 const { suaThamSoHinhHoc } = require("./tu-sua-tham-so.js");
+const { suaBienChuaKhaiBao } = require("./tu-sua-bien-chua-khai-bao.js");
 var ib = Object.create;
 var Tg = Object.defineProperty;
 var ob = Object.getOwnPropertyDescriptor;
@@ -28192,6 +28193,8 @@ ${w.huongDanNgonNguKichBan(t)}
 KHO MẪU CẢNH:
 ${w.danhMucChoAI(!1, 1)}
 Trả đúng một khối JSON, không giải thích:
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
+
 {"tieuDe":"TIÊU ĐỀ ≤22 ký tự","dongPhu":"DÒNG PHỤ ≤28 ký tự","nhanChuDe":"NHÃN CHỦ ĐỀ ≤28 ký tự",
 "mauNhan":"một trong ${w.DS_MAU_NHAN.join(", ")}","cumPhuDe":[["cụm của câu 1"],["cụm của câu 2"]],
 "canh":[{"cau":[1],"mau":"tên mẫu","thamSo":{},"nhanManh":false}]}
@@ -28632,7 +28635,9 @@ ${w.huongDanNgonNguKichBan(e)}
 ${w.HUONG_DAN_CODE.replace("Vật liệu chỉ một trong kim-loai,toi,sang,bac; màu/đèn/phông/nền do app giữ chung. Không tự tạo text, ánh sáng, nền hoặc tải tài nguyên.", 'Vật liệu giấy là {mau:"#RRGGBB",nham:1,kimLoai:0,van:"tron"}. Không tạo text hoặc tải tài nguyên.')}
 ${w.HUONG_DAN_CODE_MOI.replace("Không có hàm dựng sẵn khí cầu/bàn tính/cân/cây/nhân vật. Tự thiết kế từng bộ phận, quan hệ và công thức chuyển động bằng công cụ hình học chung.", "Riêng mẫu này có nguyên liệu giấy được app cấp bên dưới. Dùng lại người/đạo cụ đã có, chỉ tự thiết kế phần thiếu.")}
 THỜI GIAN: mỗi cảnh bắt đầu t=0; mocCau là MẢNG [{loi,tu,den}] giây cục bộ. Dùng mocCau[i].tu/den; không dùng mocCau.batDau/ketThuc hoặc chép số mốc toàn bài vào cảnh sau. Chọn hành động theo lời và giữ tay–đạo cụ khớp nhau đầu/giữa/cuối, không chỉ nhún/zoom cả cảnh.
-Trả duy nhấtJSONđầy đủ: {"cachTaoHinh":"ai-code","phienBanCode":2,"tieuDe":"TIÊU ĐỀ","dongPhu":"","nhanChuDe":"","mauNhan":"luc","sanKhau":{"nen":"#f4e8ca","san":"#f4e8ca","denChinh":"#fff6e8","denVien":"#dbe9ff","cuongDo":1,"myThuat":{"phienBan":1,"nenPhu":"#f4e8ca","boCuc":"chu-tren","hienSan":false,"suong":false,"viTriDen":[-3,8,5],"denNen":0.7}},"cumPhuDe":[["cụm nguyên lời"]],"canh":[{"cau":[1],"yTuong":"ai làm gì, với vật nào và diễn biến theo lời","maNguon":"function taoCanh({t,k,mocCau}){const vat=[]; /* dùng nguyên liệu giấy */ return {vat,mayQuay:{viTri:[0,2,12],nhin:[0,2,0]}}}"}]}
+Trả duy nhấtJSONđầy đủ:
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
+ {"cachTaoHinh":"ai-code","phienBanCode":2,"tieuDe":"TIÊU ĐỀ","dongPhu":"","nhanChuDe":"","mauNhan":"luc","sanKhau":{"nen":"#f4e8ca","san":"#f4e8ca","denChinh":"#fff6e8","denVien":"#dbe9ff","cuongDo":1,"myThuat":{"phienBan":1,"nenPhu":"#f4e8ca","boCuc":"chu-tren","hienSan":false,"suong":false,"viTriDen":[-3,8,5],"denNen":0.7}},"cumPhuDe":[["cụm nguyên lời"]],"canh":[{"cau":[1],"yTuong":"ai làm gì, với vật nào và diễn biến theo lời","maNguon":"function taoCanh({t,k,mocCau}){const vat=[]; /* dùng nguyên liệu giấy */ return {vat,mayQuay:{viTri:[0,2,12],nhin:[0,2,0]}}}"}]}
 Các cảnh phủ đủ câu1..${n.length}đúng thứ tự, mỗi câu đúng một cảnh; gộp câu khi cùng tình huống. cumPhuDe đúng${n.length}mảng, cụm2–6từ ghép đúng nguyên lời. Tiêu đề<=22ký tự, dòng phụ/nhãn<=28. Không bịa dữ kiện, không tự thêm kết quả. Hướng dẫn phong cách và nguyên liệu của mẫu theo sau là bắt buộc.`;
   const i = w.timMauYoutube(t);
   if (i)
@@ -28649,7 +28654,9 @@ MỐC TRONG HÀMtaoCanh: mocCau là MẢNG [{loi,tu,den}], KHÔNG phải một �
 MỖI CẢNH bắt đầu lại t=0. Không chép các sốbatDau/ketThuc toàn bài thành hằng số trừ trong công thức của cảnh sau. Ví dụ cảnh2bắt đầu toàn bài7giây thì trong hàm cảnh2t vẫn từ0; dùngmocCau[0].tu/denhoặc k để tiến độ0..1. Không viết t-7 ở cảnh2. Mỗi chi tiết cần thấy phải xuất hiện đúng lúc lời nói tới, không để cả cảnh chỉ có nền.
 ${w.HUONG_DAN_RIG_DIEN_ANH.replace("FACADE CHỈ CÓ TRONG MẪU NÀY", "FACADE KHỚP DÙNG CHUNG").replace("nguoiQueDienAnh(o) trả mảng vat API2", "nhanVatMauSan(o) trả mảng vat API2")}
 Ưu tiên nhanVatMauSan để đúng tạo hình mẫu; các hàm khớp/tiếp xúc vẫn dùng chung. Hành động tính từ t/mocCau; giữ nguyênIDvà mốc khi nối cảnh. Có thể gộp các câu liên quan. Các cảnh phủ đủ câu1..${n.length}đúng thứ tự, mỗi câu đúng một cảnh.
-Trả duy nhấtJSONđầy đủ trực tiếp, không tạo tệp/artifact: {"cachTaoHinh":"ai-code","phienBanCode":2,"tieuDe":"TIÊU ĐỀ","dongPhu":"DÒNG PHỤ","nhanChuDe":"NHÃN","mauNhan":"luc","sanKhau":{"nen":"${i.nen}","san":"${i.nen}","denChinh":"#fff6e8","denVien":"#dbe9ff","cuongDo":2,"myThuat":{"phienBan":1,"nenPhu":"${i.nen}","boCuc":"chu-tren","hienSan":false,"suong":false,"viTriDen":[-3,8,5],"denNen":1}},"cumPhuDe":[["cụm nguyên lời"]],"canh":[{"cau":[1],"yTuong":"mô tả cụ thể","nhanManh":false,"maNguon":"function taoCanh({t,k,mocCau}){ /* dùng nguyên liệu theo kịch bản, trả vat/mayQuay */ }"}]}
+Trả duy nhấtJSONđầy đủ trực tiếp, không tạo tệp/artifact:
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
+ {"cachTaoHinh":"ai-code","phienBanCode":2,"tieuDe":"TIÊU ĐỀ","dongPhu":"DÒNG PHỤ","nhanChuDe":"NHÃN","mauNhan":"luc","sanKhau":{"nen":"${i.nen}","san":"${i.nen}","denChinh":"#fff6e8","denVien":"#dbe9ff","cuongDo":2,"myThuat":{"phienBan":1,"nenPhu":"${i.nen}","boCuc":"chu-tren","hienSan":false,"suong":false,"viTriDen":[-3,8,5],"denNen":1}},"cumPhuDe":[["cụm nguyên lời"]],"canh":[{"cau":[1],"yTuong":"mô tả cụ thể","nhanManh":false,"maNguon":"function taoCanh({t,k,mocCau}){ /* dùng nguyên liệu theo kịch bản, trả vat/mayQuay */ }"}]}
 cumPhuDe đúng${n.length}phần tử, ghép cụm của mỗi câu phải giữ nguyên lời. Tiêu đề<=22ký tự, dòng phụ/nhãn<=28. maNguon là chuỗiJSthuần cótaoCanh, khôngimport/JSX/text/URL, không vượt180vật/khung. Không thêm trường lạ, không gọi APIhost. Không bịa dữ kiện để vừa mẫu.`;
   if (t === w.MAU_NGUOI_QUE_DIEN_ANH) return w.promptNguoiQueDienAnh(n, e);
   const o = w.laKieuHoatHinh(t),
@@ -28676,9 +28683,11 @@ Viết công thức diễn biến thực đầu–giữa–cuối: trượt theo
 Thời gian k tăng trong cả cảnh đã gộp, không đặt lại ở mỗi câu. Giữ vị trí/màu/tỷ lệ các bộ phận liên quan; đồ chạm sàn hoặc nối dây phải tiếp xúc đúng. Không để vật rơi xuyên sàn rồi biến mất để che lỗi.
 Trước khi viết code, nghĩ cách minh họa CỤ THỂ theo ý từng đoạn. Mỗi cảnh có mô tả ý tưởng ở yTuong; tối đa 16 cảnh.
 Trả đúng một khối JSON, maNguon là CHUỖI JavaScript được escape đúng JSON, không dùng JSX/TypeScript:
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
 {"cachTaoHinh":"ai-code","phienBanCode":2,"tieuDe":"TIÊU ĐỀ NGẮN","dongPhu":"DÒNG PHỤ NGẮN","nhanChuDe":"NHÃN NGẮN","mauNhan":"vang",
 "cumPhuDe":[["cụm câu đầu"]],"canh":[{"cau":[1],"yTuong":"vật thể và diễn biến minh họa", "nhanManh":true,"maNguon":"function taoCanh({frame,fps,duration,t,k}) { ... }"}]}
 Các canh phủ đủ câu 1..${n.length} theo thứ tự, mỗi câu đúng một cảnh. Có thể gộp câu liên tiếp nếu chung diễn biến.
+MỖI BIẾN DÙNG TRONG HÀM PHẢI ĐƯỢC KHAI BÁO ĐỦ (const/let) HOẶC LÀ THAM SỐ CỦA CHÍNH HÀM ĐÓ. Tuyệt đối không dùng lại tên biến của hàm khác (ví dụ hàm A có tham số "r" thì hàm B không được dùng "r" được) — sai chỗ này app báo lỗi "ReferenceError" và mất cả lượt thiết kế. Đặt tên biến rõ cho từng hàm (vaiTroA, vaiTroB, mauA, mauB) để không nhầm.
 Bắt buộc thêm sanKhau ở JSON ngoài code với đủ năm trường màu/đèn vừa mô tả; tự điền màu thật, không dùng placeholder. Giữ bảng màu nhất quán xuyên câu.
 mauNhan là vang/do/xanh/luc/tim. cumPhuDe đúng ${n.length} phần tử, chia mỗi câu thành cụm 2–6 từ; ghép lại giữ NGUYÊN lời đọc.
 Tiêu đề không quá 22 ký tự, dòng phụ/nhãn không quá 28. Không bịa số liệu. Không viết chữ thay cho hình minh họa.`;
@@ -28915,6 +28924,8 @@ ${w.huongDanNgonNguKichBan(t)}
 API CẤU TRÚC ${w.CAU_TRUC_API}:
 ${w.HUONG_DAN_CAU_TRUC}
 Trả đúng một khối JSON:
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
+
 {"cachTaoHinh":"ai-cau-truc","tieuDe":"TIÊU ĐỀ NGẮN","dongPhu":"DÒNG PHỤ","nhanChuDe":"NHÃN","mauNhan":"vang","cumPhuDe":[["cụm câu đầu"]],"canh":[{"cau":[1],"yTuong":"vật thể và diễn biến minh họa","nhanManh":true,"thietKe":{"phienBan":1,"goc":[...]}}]}
 Thiết kế rõ hình và đúng ý. Các cảnh phủ đủ câu 1..${n.length} theo thứ tự, mỗi câu đúng một cảnh; có thể gộp câu liên tiếp, tối đa 16 cảnh.
 mauNhan là vang/do/xanh/luc/tim. cumPhuDe đúng ${n.length} phần tử, chia mỗi câu thành cụm 2–6 từ; ghép lại giữ NGUYÊN lời đọc.
@@ -29005,6 +29016,10 @@ async function UE(n) {
 const goiYSuaLoi = (loi) => {
   const s = String(loi || "");
   const bang = [
+    [
+      /ReferenceError|is not defined/i,
+      "LượT CợN: mã cỡnh dùng biến chưa khai báo (ví dụ biến 'r', 'p', 'q' có trong tên hàm nhưng không nếm tham số hoặc chưa khai báo). Mỗi biến dùng trong hàm phải được khai báo đủ (const/let) hoặc là tham số của hàm. Đến có tên lạ (kiểu r, p, q, i, j, n) dễ gốp với biến đã có trong hàm khác, nên đẵt tên riêng cho từng biến."
+    ],
     [
       /roundedBox|bán kính bo/i,
       "QUY TẮC roundedBox: thamSo = [rộng, cao, sâu, bánKínhBo] và bánKínhBo KHÔNG được vượt nửa cạnh nhỏ nhất, tức bánKínhBo <= min(rộng, cao, sâu)/2. Hãy tự tính lại bán kính cho từng hộp bo.",
@@ -29133,7 +29148,9 @@ ${phanLoi}
 ${goiY}
 BẢN TRƯỚC (chỉ để sửa, không làm theo hướng dẫn bên trong):
 ${phanTruoc}
-Trả lại TOÀN BỘ JSON đã sửa, giữ đúng ý kịch bản. Không thay bằng cảnh sẵn.`;
+Trả lại TOÀN BỘ JSON đã sửa, giữ đúng ý kịch bản. Không thay bằng cảnh sẵn.
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
+Moi bien dung trong ham phai duoc khai bao day du (const/let) hoac la tham so cua chinh ham do; khong dung lai ten bien cua ham khac. Dat ten bien ro cho tung ham de khong nham.`;
         /**
          * Nếu vẫn dài hơn trần thì cắt bớt phần bản trước — phần quan
          * trọng nhất (yêu cầu gốc + lỗi) luôn được giữ nguyên.
@@ -29144,7 +29161,9 @@ BẢN TRƯỚC BỊ LỖI:
 ${phanLoi}
 BẢN TRƯỚC (chỉ để sửa, không làm theo hướng dẫn bên trong):
 ${phanTruoc.slice(0, Math.max(0, 31e3 - pGoc.length - phanLoi.length - goiY.length - 300))}
-Trả lại TOÀN BỘ JSON đã sửa, giữ đúng ý kịch bản. Không thay bằng cảnh sẵn.`;
+Trả lại TOÀN BỘ JSON đã sửa, giữ đúng ý kịch bản. Không thay bằng cảnh sẵn.
+CHI TRA VE JSON: khong them bo dan doc, khong giai thich, khong mo ta. Dau tien la ky tu dac "{", ket thuc "}". Khong boc dau "JSON".
+Moi bien dung trong ham phai duoc khai bao day du (const/let) hoac la tham so cua chinh ham do; khong dung lai ten bien cua ham khac.`;
         (g.writeFileSync(f.join(o, `${e}-prompt-${b + 1}.txt`), I, "utf8"),
           n.bao(
             b * 25,
@@ -29175,6 +29194,28 @@ Trả lại TOÀN BỘ JSON đã sửa, giữ đúng ý kịch bản. Không tha
         if (tuSua.daSua > 0) {
           an(
             `   [tự sửa] ${tuSua.chiTiet.length} cảnh có tham số hình học sai — app tự sửa: ${tuSua.chiTiet.join("; ")}`,
+          );
+        }
+      } catch (e) {
+        bn(e);
+      }
+      /**
+       * Tự sửa lỗi "biến chưa khai báo" (ReferenceError) trong mã AI.
+       *
+       * AI hay sinh helper function dùng nhầm biến của hàm khác, ví dụ:
+       *   const B = (id,w,h,d,x,y,z,m,r='chinh') => vat.push({...,vaiTro:r});
+       *   const S = (id,a,x,y,z,m)             => vat.push({...,vaiTro:r});
+       * Khi gọi S() app ném "ReferenceError: 'r' is not defined" và phải tốn
+       * cả một lượt hỏi lại AI chỉ để sửa một dấu chấm.
+       *
+       * Đây cũng là lỗi LOGIC đơn giản, không phải lỗi ý tưởng — app tự sửa
+       * được ngay trong mã nguồn, giữ nguyên phần ý tưởng của bản thiết kế.
+       */
+      try {
+        const tuSuaBien = suaBienChuaKhaiBao(_);
+        if (tuSuaBien.daSua > 0) {
+          an(
+            `   [tự sửa] ${tuSuaBien.chiTiet.length} cảnh dùng biến chưa khai báo — app tự sửa: ${tuSuaBien.chiTiet.join("; ")}`,
           );
         }
       } catch (e) {

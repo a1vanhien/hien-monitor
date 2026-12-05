@@ -190,6 +190,8 @@ Vật liệu chỉ một trong kim-loai,toi,sang,bac; màu/đèn/phông/nền do
 Tối đa ${Jn.vat} vật mỗi khung. Hình học/thamSo/diem giữ cố định nếu có thể, dùng tiLe/viTri/goc/mo cho chuyển động.
 Giữ vật thể chủ yếu trong x=-3..3, y=0..5, z=-2..2. Sàn y=0, trục Y hướng LÊN. Camera viTri mặc định [0,3,11], nhin [0,2,0].
 Thiết kế rõ hình, đủ lớn, có diễn biến đầu/giữa/cuối; tránh một khối chỉ xoay suốt cảnh. Kết cảnh vẫn thấy rõ ý chính.
+QUY TAC DAU RA: chi tra ve MOT khoi JSON hop le, KHONG viet them loi giai thich, khong mo ta, khong dan doc. Khong boc dau "JSON" hay "Duoi day la". Ket qua bat dau bang dau "{".
+QUY TAC BIEN: moi bien dung trong ham PHAI duoc khai bao day du (const/let) hoac la tham so cua ham. KHONG dung lai ten bien cua ham khac (vi du ham A co tham so "r" thi ham B khong duoc dung "r" duoc). Dat ten bien ro cho tung ham (vi du vaiTroA, vaiTroB) de khong nham.
 Code chạy trong máy JavaScript cách ly, KHÔNG có THREE, React, DOM, Node, require, import, fetch, thời gian hệ thống hay Math.random.
 Tính kết quả chỉ từ frame/fps/duration, không dùng biến đếm tích lũy hoặc trạng thái lần gọi trước. Không async, không Promise, không JSX, không export.
 Đầu ra phải hữu hạn và giống nhau khi gọi lại cùng frame. Hãy tự viết công thức, vòng lặp tạo vật thể và chuyển động thay vì liệt kê các khung hình.`,eh=`BỔ SUNG API 2 (dùng thay giới hạn bốn vật liệu ở mô tả cũ):
