@@ -10477,7 +10477,7 @@ async function nl(n) {
 const tM = "https://chatgpt.com/",
   so = Zp,
   Ky = 'button[data-testid="stop-button"], main button[aria-label="Stop" i], main button[aria-label="Dừng" i], main button[aria-label="Ngừng" i], main button[aria-label*="Stop" i], main button[aria-label*="Ngừng" i]',
-  ma = '[data-message-author-role="assistant"], [data-message-role="assistant"], [data-markdown-text-style="assistant-message"], model-response';
+  ma = '[data-response-body], [data-message-author-role="assistant"], [data-message-role="assistant"], [data-markdown-text-style="assistant-message"], model-response';
 async function eM(n) {
   (await Mr(n),
     await n.goto(tM, {waitUntil: "domcontentloaded", timeout: 9e4}),
@@ -10529,10 +10529,43 @@ async function hs(n) {
     return "";
   }
 }
+/**
+ * Nút "Sao chép" của lượt trả lời assistant.
+ *
+ * ChatGPT có nhiều nút copy cùng nằm trong trang:
+ *   - "Sao chép tin nhắn"  → action bar của TIN NHẮN NGƯỜI DÙNG
+ *   - "Sao chép mã"        → nằm trong khối code của câu trả lời
+ *   - "Sao chép"           → action bar của LƯỢT TRẢ LỜI ASSISTANT
+ *
+ * Bấm nhầm hai nút đầu thì clipboard nhận về nội dung sai (rỗng hoặc chỉ
+ * phần code). Vì vậy app ưu tiên nút có aria-label đúng bằng "Sao chép"/
+ * "Copy", và loại trừ mọi nút copy mã / copy tin nhắn / copy câu lệnh.
+ */
 const Ic =
     'button[data-testid="copy-turn-action-button"], button[aria-label="Copy" i], button[aria-label="Sao chép" i], button[aria-label*="Copy" i], button[aria-label*="Sao chép" i]',
+  IcLuot =
+    'button[data-testid="copy-turn-action-button"], button[aria-label="Copy" i], button[aria-label="Sao chép" i], button[aria-label*="Copy" i]:not([aria-label*="code" i]):not([aria-label*="mã" i]):not([aria-label*="message" i]):not([aria-label*="tin nhắn" i]):not([aria-label*="tin nhắn" i]):not([aria-label*="lệnh" i]):not([aria-label*="prompt" i]), button[aria-label*="Sao chép" i]:not([aria-label*="code" i]):not([aria-label*="mã" i]):not([aria-label*="message" i]):not([aria-label*="tin nhắn" i]):not([aria-label*="lệnh" i]):not([aria-label*="prompt" i])',
   iM =
     './ancestor::*[.//button[@data-testid="copy-turn-action-button"] or .//button[contains(@aria-label,"Copy")] or .//button[contains(@aria-label,"Sao chép")]][1]';
+/**
+ * Chon dung the luot tra loi cuoi cung.
+ *
+ * Giao dien ChatGPT tao nhieu node assistant song song (mot so node rong luc
+ * dang render) - nen khong the lay `last()` lien truc tiep. Ham nay chon
+ * phan tu CUOI CUNG co noi dung that su.
+ */
+async function locMa(n) {
+  const e = n.locator(ma);
+  const k = await e
+    .evaluateAll((els) => {
+      let i = -1;
+      for (let j = 0; j < els.length; j++)
+        if ((els[j].innerText || els[j].textContent || "").trim()) i = j;
+      return i;
+    })
+    .catch(() => -1);
+  return k >= 0 ? e.nth(k) : e.last();
+}
 /**
  * Tìm nút Copy của lượt trả lời cuối cùng.
  *
@@ -10540,10 +10573,24 @@ const Ic =
  * đặt nó ở <li> kế tiếp cùng cấp trong transcript — nên nút Copy KHÔNG
  * còn là hậu duệ của lượt trả lời. Vì vậy phải thử lần lượt từ hẹp tới
  * rộng: trong chính lượt → anh em kế tiếp → toàn trang.
+ *
+ * Ưu tiên `IcLuot` (nút copy của lượt trả lời) vì trang có nhiều nút
+ * "Sao chép" khác: "Sao chép tin nhắn" (của người dùng) và "Sao chép mã"
+ * (trong khối code) — bấm nhầm sẽ copy ra sai nội dung.
  */
 async function ss(n) {
-  const e = n.locator(ma).last(),
+  const e = await locMa(n),
     t = [
+      // Nut Copy cua luot tra loi nam trong `.turn-action-controls`, la ANH EM
+      // cung cap voi noi dung chu khong phai hau due cua no.
+      e.locator("xpath=ancestor::*[@data-talvt-turn-state][1]")
+        .locator(".turn-action-controls")
+        .locator(IcLuot),
+      e.locator(`xpath=${iM}`).locator(IcLuot),
+      e.locator(IcLuot),
+      e.locator("xpath=following-sibling::*[1]").locator(IcLuot),
+      e.locator("xpath=../following-sibling::*[1]").locator(IcLuot),
+      e.locator("xpath=ancestor::*[1]/following-sibling::*[1]").locator(IcLuot),
       e.locator(`xpath=${iM}`).locator(Ic),
       e.locator(Ic),
       e.locator("xpath=following-sibling::*[1]").locator(Ic),
@@ -10558,7 +10605,7 @@ async function ss(n) {
 }
 async function Ed(n) {
   try {
-    const t = n.locator(ma).last().locator("xpath=./ancestor::*[@data-talvt-turn-state][1]");
+    const t = (await locMa(n)).locator("xpath=./ancestor::*[@data-talvt-turn-state][1]");
     return (await t.count()) && (await t.getAttribute("data-talvt-turn-state")) === "failed"
       ? !1
       : (await (await ss(n)).count()) > 0;
@@ -10592,17 +10639,54 @@ async function aM(n) {
     (await t.count()) && (await t.click({timeout: 5e3}));
   } catch {}
 }
+/**
+ * Doc noi dung cua luot tra loi cuoi cung.
+ *
+ * Giao dien ChatGPT hien tai boc noi dung vao mot <div data-response-body>
+ * chua toan bo markdown cua luot. Cac selector cu (data-message-author-role
+ * v.v.) chi match mot phan con rong hoac khong con ton tai, nen uu tien
+ * [data-response-body] truoc.
+ *
+ * Ve phan code: neu luot tra loi co mot khoi code duy nhat va phan van xuoi
+ * khong co gi (chi con mot dong loi dan), thi lay noi dung khoi code - do chinh
+ * la thu app muon. Neu co van xuoi thi giu cai, vi lan sau app tach JSON.
+ */
+/**
+ * Doc noi dung cua luot tra loi cuoi cung.
+ *
+ * Giao dien ChatGPT hien tai boc noi dung vao mot <div data-response-body>
+ * chua TOAN BO markdown cua luot (van xuoi + khong code). Cac selector cu
+ * (data-message-author-role v.v.) hoac khong con ton tai, hoac chi match phan
+ * con rong - nen uu tien [data-response-body] truoc.
+ *
+ * Ve khoi code: app muon dung phan JSON trong code block. Neu luot tra loi chi
+ * co khoi code va vai dong loi dan ngan, lay khoi code. Neu con van xuoi that
+ * thi giu NGUYEN VEN con phan van xuoi do phia truoc khoi code.
+ */
 async function mh(n) {
   return n.evaluate((t) => {
-    const e = [...document.querySelectorAll(t)],
-      i = e[e.length - 1];
+    const e = [...document.querySelectorAll(t)];
+    // Chon phan tu CUOI CUNG co noi dung that su - bo qua node rong/placeholder.
+    // (Giao dien moi tao nhieu node rong song song khi dang render.)
+    let i = null;
+    for (const el of e)
+      if ((el.innerText || el.textContent || "").trim()) i = el;
     if (!i) return "";
-    const o = i.querySelector("pre, code"),
-      a = (i.innerText || "").trim(),
+    const a = (i.innerText || "").trim(),
       c = (i.textContent || "").trim(),
-      r = a.length >= c.length * 0.9 ? a : c,
-      h = o ? (o.innerText || "").trim() : "";
-    return h && r.endsWith(h) && r.length - h.length <= 24 ? h : r;
+      r = a.length >= c.length * 0.9 ? a : c;
+    const pres = [...i.querySelectorAll("pre")],
+      o = pres.length ? pres[pres.length - 1] : null;
+    if (!o) return r;
+    const h = (o.innerText || o.textContent || "").trim();
+    if (!h) return r;
+    // Phan van xuoi nam TRUOC khoi code.
+    const truoc = r.slice(0, r.length - h.length).trim();
+    // Chi con loi dan ngan -> noi dung la khoi code thu.
+    const chiLoiDan = truoc.length <= 150;
+    if (chiLoiDan) return h;
+    // Con van xuoi that -> giu van xuoi + khoi code (khong bo gi).
+    return r;
   }, ma);
 }
 async function cM(n, t, e, i, o = 18e4) {
@@ -10620,11 +10704,11 @@ async function cM(n, t, e, i, o = 18e4) {
     (await xn(n, "chatgpt"), await Vy(n));
     const p = await hs(n),
       y = await n
-        .locator(Ic)
+        .locator(IcLuot)
         .count()
         .catch(() => 0);
     if (!((!!p && p !== t) || y > e)) continue;
-    const b = n.locator(ma).last().locator("xpath=./ancestor::*[@data-talvt-turn-state][1]");
+    const b = (await locMa(n)).locator("xpath=./ancestor::*[@data-talvt-turn-state][1]");
     if ((await b.count()) && (await b.getAttribute("data-talvt-turn-state")) === "failed") continue;
     const k = await oM(n);
     if (k.co) {
@@ -10690,7 +10774,7 @@ async function rM(n, t, e = !1, i) {
     await _r());
   let a = await hs(n),
     c = await n
-      .locator(Ic)
+      .locator(IcLuot)
       .count()
       .catch(() => 0);
   (w.ambientThrowIfCancelled(),
@@ -10717,7 +10801,7 @@ async function rM(n, t, e = !1, i) {
         layLaiMoc: async () => {
           ((a = await hs(n)),
             (c = await n
-              .locator(Ic)
+              .locator(IcLuot)
               .count()
               .catch(() => 0)));
         },
