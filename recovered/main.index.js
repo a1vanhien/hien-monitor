@@ -3510,7 +3510,10 @@ const ha = "base",
 let Oo = null,
   Qe = null;
 function Ok() {
-  return ((Oo = Y.randomUUID()), `${Di}/api/desktop/auth?state=${encodeURIComponent(Oo)}&scheme=${Fk}`);
+  return (
+    (Oo = Y.randomUUID()),
+    `${Di}/api/desktop/auth?state=${encodeURIComponent(Oo)}&scheme=${Fk}&provider=google`
+  );
 }
 function Bk(n) {
   return Oo === null || n === Oo;
