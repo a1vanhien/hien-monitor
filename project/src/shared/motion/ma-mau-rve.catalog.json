@@ -1,0 +1,37 @@
+{
+  "Mm": [
+    {
+      "slug": "progress-steps",
+      "name": "Progress Steps",
+      "category": "Content Animation",
+      "tier": "free",
+      "duration": 90,
+      "fps": 30,
+      "author": "React Video Editor",
+      "page": "https://www.reactvideoeditor.com/remotion-templates/progress-steps",
+      "sha256": "3eb6083cfff33dec2a9eb435920667814988b0e8db393d45af448ea039986c78"
+    },
+    {
+      "slug": "line-chart",
+      "name": "Line Chart",
+      "category": "Charts & Data",
+      "tier": "free",
+      "duration": 90,
+      "fps": 30,
+      "author": "React Video Editor",
+      "page": "https://www.reactvideoeditor.com/remotion-templates/line-chart",
+      "sha256": "54ca421d0fa5a41c3528e3f60c2005aa20752bc053394b6c2ae846baa34dbe01"
+    },
+    {
+      "slug": "quote-card",
+      "name": "Quote Card",
+      "category": "Intro & Outro",
+      "tier": "free",
+      "duration": 90,
+      "fps": 30,
+      "author": "React Video Editor",
+      "page": "https://www.reactvideoeditor.com/remotion-templates/quote-card",
+      "sha256": "1d85f18158378f57eeae903f3e854557a07139c255fe22aa2d14c07ee22e90fb"
+    }
+  ]
+}

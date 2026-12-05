@@ -1,0 +1,490 @@
+[
+  {
+    "file": "src/shared/motion/khoa.ts",
+    "bytes": 1375
+  },
+  {
+    "file": "src/shared/motion/ma-mau-rve.catalog.json",
+    "bytes": 948
+  },
+  {
+    "file": "src/shared/motion/ma-mau-ngoai.ts",
+    "bytes": 7096
+  },
+  {
+    "file": "src/shared/motion/danh-muc.ts",
+    "bytes": 20818
+  },
+  {
+    "file": "src/shared/motion/phong-cach.ts",
+    "bytes": 1035
+  },
+  {
+    "file": "src/shared/motion/bo-mau-a.ts",
+    "bytes": 3193
+  },
+  {
+    "file": "src/shared/motion/tim-nguyen-lieu.ts",
+    "bytes": 2325
+  },
+  {
+    "file": "src/shared/motion/phan-canh.ts",
+    "bytes": 8403
+  },
+  {
+    "file": "src/motion/ma-mau-rve/progress-steps.tsx",
+    "bytes": 5203
+  },
+  {
+    "file": "src/motion/ma-mau-rve/line-chart.tsx",
+    "bytes": 4971
+  },
+  {
+    "file": "src/motion/ma-mau-rve/quote-card.tsx",
+    "bytes": 2277
+  },
+  {
+    "file": "src/shared/motion/ti-le-khung.ts",
+    "bytes": 884
+  },
+  {
+    "file": "src/motion/khung/khung-hinh.ts",
+    "bytes": 336
+  },
+  {
+    "file": "src/shared/motion/bo-cuc-code.ts",
+    "bytes": 1534
+  },
+  {
+    "file": "src/motion/khung/ChuVideo.tsx",
+    "bytes": 8040
+  },
+  {
+    "file": "src/motion/khung/MaMauNgoai.tsx",
+    "bytes": 1914
+  },
+  {
+    "file": "src/shared/motion/xe-gothic.ts",
+    "bytes": 3371
+  },
+  {
+    "file": "src/motion/khung/mo-hinh-xe-gothic.ts",
+    "bytes": 11693
+  },
+  {
+    "file": "src/motion/khung/chung3d.tsx",
+    "bytes": 5506
+  },
+  {
+    "file": "src/motion/khung/XeGothic.tsx",
+    "bytes": 4507
+  },
+  {
+    "file": "src/shared/motion/ban-ve-ky-thuat-3d.ts",
+    "bytes": 4411
+  },
+  {
+    "file": "src/shared/motion/code-api.ts",
+    "bytes": 7528
+  },
+  {
+    "file": "src/motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "bytes": 2353
+  },
+  {
+    "file": "src/motion/khung/hinh-hoc-code.ts",
+    "bytes": 1597
+  },
+  {
+    "file": "src/shared/motion/mau-thu-cong.ts",
+    "bytes": 20543
+  },
+  {
+    "file": "src/motion/khung/hinh-phong-cach.ts",
+    "bytes": 3181
+  },
+  {
+    "file": "src/motion/khung/can-khung-code.ts",
+    "bytes": 4165
+  },
+  {
+    "file": "src/shared/motion/hoat-hinh.ts",
+    "bytes": 258
+  },
+  {
+    "file": "src/motion/nguyen-lieu/van-chat-lieu.ts",
+    "bytes": 2964
+  },
+  {
+    "file": "src/motion/nguyen-lieu/van-thu-cong.ts",
+    "bytes": 3861
+  },
+  {
+    "file": "src/motion/khung/VatChatLieu.tsx",
+    "bytes": 1963
+  },
+  {
+    "file": "src/motion/khung/VatThuCong.tsx",
+    "bytes": 2620
+  },
+  {
+    "file": "src/motion/khung/VatPhongCachDacBiet.tsx",
+    "bytes": 7277
+  },
+  {
+    "file": "src/motion/khung/VatPhongCachDotHai.tsx",
+    "bytes": 6525
+  },
+  {
+    "file": "src/shared/motion/phong-cach-dac-biet-dot-hai.ts",
+    "bytes": 18119
+  },
+  {
+    "file": "src/motion/khung/SanKhauGuong.tsx",
+    "bytes": 840
+  },
+  {
+    "file": "src/motion/khung/CanhCode.tsx",
+    "bytes": 10951
+  },
+  {
+    "file": "src/motion/khung/BanVeKyThuat3D.tsx",
+    "bytes": 1904
+  },
+  {
+    "file": "src/shared/motion/phong-cach-dac-biet.ts",
+    "bytes": 23263
+  },
+  {
+    "file": "src/motion/khung/HauKyPhongCachDotHai.tsx",
+    "bytes": 5046
+  },
+  {
+    "file": "src/motion/khung/PhongCachDacBiet.tsx",
+    "bytes": 3590
+  },
+  {
+    "file": "src/motion/mau/chong.tsx",
+    "bytes": 2334
+  },
+  {
+    "file": "src/motion/mau/ho-sau.tsx",
+    "bytes": 3520
+  },
+  {
+    "file": "src/motion/mau/con-duong.tsx",
+    "bytes": 5807
+  },
+  {
+    "file": "src/motion/mau/so-nhay.tsx",
+    "bytes": 3933
+  },
+  {
+    "file": "src/motion/mau/bieu-do.tsx",
+    "bytes": 5670
+  },
+  {
+    "file": "src/motion/mau/so-sanh.tsx",
+    "bytes": 3198
+  },
+  {
+    "file": "src/motion/mau/can-bang.tsx",
+    "bytes": 3474
+  },
+  {
+    "file": "src/motion/mau/vong-lap.tsx",
+    "bytes": 3934
+  },
+  {
+    "file": "src/motion/mau/bac-thang.tsx",
+    "bytes": 4283
+  },
+  {
+    "file": "src/motion/mau/chu-lon.tsx",
+    "bytes": 3201
+  },
+  {
+    "file": "src/motion/mau/bieu-tuong.tsx",
+    "bytes": 16906
+  },
+  {
+    "file": "src/motion/mau/dam-dong.tsx",
+    "bytes": 3420
+  },
+  {
+    "file": "src/shared/motion/khi-cau-tu-dung.ts",
+    "bytes": 1193
+  },
+  {
+    "file": "src/motion/mau/khi-cau-tu-dung.tsx",
+    "bytes": 9173
+  },
+  {
+    "file": "src/motion/mau/an-du-mo-rong.tsx",
+    "bytes": 8203
+  },
+  {
+    "file": "src/motion/mau/index.ts",
+    "bytes": 408
+  },
+  {
+    "file": "src/motion/mau/net-2d.tsx",
+    "bytes": 19445
+  },
+  {
+    "file": "src/shared/motion/mau-bien-tap.ts",
+    "bytes": 14669
+  },
+  {
+    "file": "src/shared/motion/nhip-bien-tap.ts",
+    "bytes": 761
+  },
+  {
+    "file": "src/shared/motion/mau-ke-chuyen.ts",
+    "bytes": 1872
+  },
+  {
+    "file": "src/shared/motion/chu.ts",
+    "bytes": 8668
+  },
+  {
+    "file": "src/shared/motion/chu-autoedit.json",
+    "bytes": 12978
+  },
+  {
+    "file": "src/shared/motion/mau-chu-autoedit.ts",
+    "bytes": 3081
+  },
+  {
+    "file": "src/shared/motion/mau-chu.ts",
+    "bytes": 2162
+  },
+  {
+    "file": "src/motion/khung/VeChuTheoMau.tsx",
+    "bytes": 5084
+  },
+  {
+    "file": "src/motion/khung/CanhBienTap.tsx",
+    "bytes": 15343
+  },
+  {
+    "file": "src/motion/khung/ChuSangTao.tsx",
+    "bytes": 2295
+  },
+  {
+    "file": "src/motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "bytes": 1137
+  },
+  {
+    "file": "src/motion/nguyen-lieu/nap-vat-the.ts",
+    "bytes": 201
+  },
+  {
+    "file": "src/shared/motion/nguyen-lieu-nen.ts",
+    "bytes": 27304
+  },
+  {
+    "file": "src/shared/motion/boi-canh.ts",
+    "bytes": 12455
+  },
+  {
+    "file": "src/shared/motion/may-quay.ts",
+    "bytes": 1198
+  },
+  {
+    "file": "src/shared/motion/dong-tac-nguon.ts",
+    "bytes": 1571
+  },
+  {
+    "file": "src/shared/motion/vat-ghep.ts",
+    "bytes": 3385
+  },
+  {
+    "file": "src/shared/motion/tien-trinh-canh.ts",
+    "bytes": 3910
+  },
+  {
+    "file": "src/shared/motion/dan-canh-thu.ts",
+    "bytes": 8336
+  },
+  {
+    "file": "src/shared/motion/chuyen-dong-vat.ts",
+    "bytes": 3084
+  },
+  {
+    "file": "src/motion/nguyen-lieu/NenDong.tsx",
+    "bytes": 4170
+  },
+  {
+    "file": "src/motion/nguyen-lieu/BoiCanhNen.tsx",
+    "bytes": 13333
+  },
+  {
+    "file": "src/motion/nguyen-lieu/vat-trinh-bay.ts",
+    "bytes": 711
+  },
+  {
+    "file": "src/motion/nguyen-lieu/dong-tac-nguon.ts",
+    "bytes": 1532
+  },
+  {
+    "file": "src/motion/nguyen-lieu/NhomVatGhep.tsx",
+    "bytes": 2564
+  },
+  {
+    "file": "src/motion/nguyen-lieu/DanCanhToHop.tsx",
+    "bytes": 5338
+  },
+  {
+    "file": "src/motion/nguyen-lieu/CanhVatKho.tsx",
+    "bytes": 2227
+  },
+  {
+    "file": "src/shared/motion/chuyen-canh-thu.ts",
+    "bytes": 2286
+  },
+  {
+    "file": "src/shared/types.ts",
+    "bytes": 1482
+  },
+  {
+    "file": "src/shared/motion/bien-tap-dac-biet.ts",
+    "bytes": 6402
+  },
+  {
+    "file": "src/shared/motion/minh-hoa-phang.ts",
+    "bytes": 1009
+  },
+  {
+    "file": "src/shared/motion/minh-hoa-net-tay.ts",
+    "bytes": 6915
+  },
+  {
+    "file": "src/shared/motion/nguoi-que.ts",
+    "bytes": 7386
+  },
+  {
+    "file": "src/shared/motion/nguoi-que-dien-anh.ts",
+    "bytes": 33494
+  },
+  {
+    "file": "src/shared/motion/cat-giay-nguyen-lieu.ts",
+    "bytes": 25530
+  },
+  {
+    "file": "src/shared/motion/cat-giay-minh-hoa.ts",
+    "bytes": 13848
+  },
+  {
+    "file": "src/shared/motion/mau-youtube.ts",
+    "bytes": 29508
+  },
+  {
+    "file": "src/shared/motion/thu-vien-hoat-hinh.catalog.json",
+    "bytes": 333868
+  },
+  {
+    "file": "src/shared/motion/thu-vien-hoat-hinh.ts",
+    "bytes": 9493
+  },
+  {
+    "file": "src/shared/mau-motion.ts",
+    "bytes": 22542
+  },
+  {
+    "file": "src/shared/motion/nguyen-lieu-phang.ts",
+    "bytes": 13259
+  },
+  {
+    "file": "src/shared/motion/mau-trinh-bay.ts",
+    "bytes": 33646
+  },
+  {
+    "file": "src/shared/motion/bo-mau-video.ts",
+    "bytes": 11225
+  },
+  {
+    "file": "src/motion/khung/KhungMauVideo.tsx",
+    "bytes": 1503
+  },
+  {
+    "file": "src/motion/khung/KhungKeChuyen.tsx",
+    "bytes": 14213
+  },
+  {
+    "file": "src/motion/khung/CanhNetVe.tsx",
+    "bytes": 4756
+  },
+  {
+    "file": "src/motion/khung/CuonTranh.tsx",
+    "bytes": 1604
+  },
+  {
+    "file": "src/motion/khung/CanhBaMauMoi.tsx",
+    "bytes": 8050
+  },
+  {
+    "file": "src/motion/khung/CanhNguyenLieu.tsx",
+    "bytes": 23679
+  },
+  {
+    "file": "src/shared/motion/mau-rieng.ts",
+    "bytes": 7554
+  },
+  {
+    "file": "src/motion/khung/chuyen-dong-framesmith.ts",
+    "bytes": 564
+  },
+  {
+    "file": "src/motion/khung/BienTapDacBiet.tsx",
+    "bytes": 13761
+  },
+  {
+    "file": "src/motion/khung/hinh-minh-hoa-phang.ts",
+    "bytes": 3369
+  },
+  {
+    "file": "src/motion/khung/MinhHoaNetTay.tsx",
+    "bytes": 4416
+  },
+  {
+    "file": "src/motion/khung/NguoiQueDienAnh.tsx",
+    "bytes": 5241
+  },
+  {
+    "file": "src/motion/khung/MauYoutube.tsx",
+    "bytes": 8041
+  },
+  {
+    "file": "src/motion/khung/CatGiayMinhHoa.tsx",
+    "bytes": 4271
+  },
+  {
+    "file": "src/shared/motion/nguon-nhan-vat.ts",
+    "bytes": 1149
+  },
+  {
+    "file": "src/motion/khung/NguoiQueNguon.tsx",
+    "bytes": 2311
+  },
+  {
+    "file": "src/shared/motion/track-thu-vien.ts",
+    "bytes": 424
+  },
+  {
+    "file": "src/motion/khung/ThuVienHoatHinh.tsx",
+    "bytes": 10993
+  },
+  {
+    "file": "src/motion/khung/Video.tsx",
+    "bytes": 18701
+  },
+  {
+    "file": "src/motion/Root.tsx",
+    "bytes": 678
+  },
+  {
+    "file": "src/motion/index.ts",
+    "bytes": 30
+  }
+]

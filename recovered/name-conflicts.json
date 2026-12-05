@@ -1,0 +1,2988 @@
+{
+  "data": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/SanKhauGuong.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "shared/motion/ban-ve-ky-thuat-3d.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/minh-hoa-net-tay.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/phong-cach-dac-biet.ts"
+  ],
+  "pc": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/phan-canh.ts"
+  ],
+  "moc": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "f": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/hoat-hinh.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "w": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "h": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "ngang": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/mau-ke-chuyen.ts",
+    "shared/motion/ti-le-khung.ts"
+  ],
+  "ds": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "hinh": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/SanKhauGuong.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/so-nhay.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts"
+  ],
+  "cur": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/phan-canh.ts"
+  ],
+  "i": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/vat-ghep.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "c": [
+    "motion/khung/BanVeKyThuat3D.tsx",
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/nguon-nhan-vat.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/xe-gothic.ts",
+    "shared/types.ts"
+  ],
+  "chu": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "rong": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-ke-chuyen.ts"
+  ],
+  "co": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/mau-youtube.ts"
+  ],
+  "ctx": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/VeChuTheoMau.tsx"
+  ],
+  "dong": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/chu-lon.tsx"
+  ],
+  "tu": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "thu": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx"
+  ],
+  "cum": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "dau": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/dam-dong.tsx",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "con": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "key": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx"
+  ],
+  "cu": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "den": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/Video.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "shared/motion/nhip-bien-tap.ts"
+  ],
+  "s": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "r": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/nguyen-lieu-phang.ts"
+  ],
+  "sau": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/Video.tsx",
+    "motion/mau/chu-lon.tsx",
+    "shared/motion/chuyen-canh-thu.ts"
+  ],
+  "diem": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "_": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/khi-cau-tu-dung.ts"
+  ],
+  "t": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/track-thu-vien.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "j": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/vat-ghep.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "x": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/ti-le-khung.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/tim-nguyen-lieu.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "y": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "mau": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "fit": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "d": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/nguon-nhan-vat.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/phong-cach.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "so": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/chong.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/may-quay.ts"
+  ],
+  "toi": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx"
+  ],
+  "nhan": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-cuc-code.ts"
+  ],
+  "quay": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/boi-canh.ts"
+  ],
+  "q": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/vong-lap.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "cw": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "ch": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/VeChuTheoMau.tsx"
+  ],
+  "cx": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "cy": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "xy": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/mau/net-2d.tsx"
+  ],
+  "a": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "px": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx"
+  ],
+  "py": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx"
+  ],
+  "x0": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/ho-sau.tsx"
+  ],
+  "y0": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx"
+  ],
+  "x1": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts"
+  ],
+  "y1": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts"
+  ],
+  "ke": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts"
+  ],
+  "raw": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "fps": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/nhip-bien-tap.ts"
+  ],
+  "keHoach": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/bien-tap-dac-biet.ts"
+  ],
+  "zoom": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "chiSo": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/PhongCachDacBiet.tsx",
+    "motion/khung/SanKhauGuong.tsx",
+    "shared/motion/bo-mau-a.ts"
+  ],
+  "c2": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/nhip-bien-tap.ts"
+  ],
+  "k": [
+    "motion/khung/BienTapDacBiet.tsx",
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/dong-tac-nguon.ts",
+    "shared/motion/hoat-hinh.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-bien-tap.ts",
+    "shared/motion/mau-chu.ts",
+    "shared/motion/mau-ke-chuyen.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-thu-cong.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/vat-ghep.ts",
+    "shared/motion/xe-gothic.ts",
+    "shared/types.ts"
+  ],
+  "may": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "dai": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/chu-lon.tsx",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "uuTienTieuDiem": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx"
+  ],
+  "hop": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/SanKhauGuong.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "matrix": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhNetVe.tsx"
+  ],
+  "v": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-trinh-bay.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/dong-tac-nguon.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-trinh-bay.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/nguon-nhan-vat.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/phong-cach.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/ti-le-khung.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/tim-nguyen-lieu.ts",
+    "shared/motion/vat-ghep.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "n": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "box": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts"
+  ],
+  "geo": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx"
+  ],
+  "frame": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/ma-mau-rve/quote-card.tsx",
+    "shared/motion/nhip-bien-tap.ts"
+  ],
+  "gan": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts"
+  ],
+  "e": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "shared/motion/chuyen-canh-thu.ts"
+  ],
+  "cao": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/mau-ke-chuyen.ts"
+  ],
+  "boCuc": [
+    "motion/khung/can-khung-code.ts",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/mau-rieng.ts"
+  ],
+  "vung": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/bieu-do.tsx"
+  ],
+  "tam": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "shared/motion/nguyen-lieu-phang.ts"
+  ],
+  "len": [
+    "motion/khung/can-khung-code.ts",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx"
+  ],
+  "nhin": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/chung3d.tsx"
+  ],
+  "z": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "b": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/so-sanh.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "viTri": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "p": [
+    "motion/khung/can-khung-code.ts",
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/mau-chu.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phong-cach.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "kieu": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/KhungMauVideo.tsx",
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/khung/Video.tsx",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/hoat-hinh.ts",
+    "shared/motion/phong-cach-dac-biet-dot-hai.ts"
+  ],
+  "mocCau": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "mocCuoiCau": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "dat": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "ve": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "nen": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/mau-rieng.ts"
+  ],
+  "W": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "shared/motion/khoa.ts"
+  ],
+  "H": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "shared/motion/khoa.ts"
+  ],
+  "canh": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/Video.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "cau": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "doDai": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "truoc": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "id": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "shared/mau-motion.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-chu.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/phong-cach-dac-biet.ts"
+  ],
+  "vong": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/vong-lap.tsx"
+  ],
+  "d2": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "vat": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/mau/chong.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "motion/nguyen-lieu/vat-trinh-bay.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "goc": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/vong-lap.tsx",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "lech": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx"
+  ],
+  "q2": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "ro": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "rx": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "ry": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "tamY": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "g": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts"
+  ],
+  "a2": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "Y": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/vong-lap.tsx"
+  ],
+  "R": [
+    "motion/khung/CanhBaMauMoi.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/vong-lap.tsx"
+  ],
+  "loi": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/khung/XeGothic.tsx",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "khung": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/Root.tsx",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts"
+  ],
+  "hienTai": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "_a": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/mau-motion.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-trinh-bay.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/tim-nguyen-lieu.ts"
+  ],
+  "_b": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/Video.tsx",
+    "shared/motion/mau-rieng.ts"
+  ],
+  "_c": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/Video.tsx",
+    "shared/motion/mau-rieng.ts"
+  ],
+  "_d": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/Video.tsx",
+    "shared/motion/mau-rieng.ts"
+  ],
+  "_e": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "_f": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "_g": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "m": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/hinh-hoc-code.ts",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/SanKhauGuong.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/nguyen-lieu/vat-trinh-bay.ts",
+    "shared/mau-motion.ts",
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/khoa.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-bien-tap.ts",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-thu-cong.ts",
+    "shared/motion/mau-trinh-bay.ts",
+    "shared/motion/mau-youtube.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/phong-cach-dac-biet-dot-hai.ts",
+    "shared/motion/phong-cach-dac-biet.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "noiDung": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/ma-mau-rve/quote-card.tsx",
+    "shared/motion/ma-mau-ngoai.ts"
+  ],
+  "ben": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/ChuSangTao.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "shared/motion/boi-canh.ts"
+  ],
+  "dx": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "vao": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "mo": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/nguyen-lieu/vat-trinh-bay.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "dang": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/VeChuTheoMau.tsx"
+  ],
+  "giay": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/khi-cau-tu-dung.ts"
+  ],
+  "lon": [
+    "motion/khung/CanhBienTap.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/so-sanh.tsx",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "Vat": [
+    "motion/khung/CanhCode.tsx",
+    "motion/mau/bieu-tuong.tsx"
+  ],
+  "bang": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/Video.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NenDong.tsx"
+  ],
+  "vien": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx"
+  ],
+  "chat": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx"
+  ],
+  "camera": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx"
+  ],
+  "moi": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/CanhNguyenLieu.tsx"
+  ],
+  "mt": [
+    "motion/khung/CanhCode.tsx",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/mau-youtube.ts"
+  ],
+  "ra": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/Video.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "tex": [
+    "motion/khung/CanhCode.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts"
+  ],
+  "khoa": [
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/mau/ho-sau.tsx",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/ma-mau-ngoai.ts"
+  ],
+  "net": [
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/nguyen-lieu-phang.ts"
+  ],
+  "duong": [
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx"
+  ],
+  "xuatHien": [
+    "motion/khung/CanhNetVe.tsx",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "ma": [
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/NenDong.tsx",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/nguyen-lieu-phang.ts",
+    "shared/motion/phong-cach.ts"
+  ],
+  "tienDo": [
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/so-nhay.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "i2": [
+    "motion/khung/CanhNetVe.tsx",
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "pha": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/bo-mau-a.ts"
+  ],
+  "bien": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx"
+  ],
+  "doi": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/boi-canh.ts"
+  ],
+  "trai": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/an-du-mo-rong.tsx"
+  ],
+  "duoi": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts"
+  ],
+  "tren": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/mau/con-duong.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "scale": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MaMauNgoai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx"
+  ],
+  "v2": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/ma-mau-ngoai.ts"
+  ],
+  "b2": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "sx": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/mau/can-bang.tsx"
+  ],
+  "sy": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/KhungKeChuyen.tsx"
+  ],
+  "kq": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx"
+  ],
+  "dy": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/nguyen-lieu/van-thu-cong.ts"
+  ],
+  "nguon": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/bien-tap-dac-biet.ts"
+  ],
+  "transform": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "muc": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/danh-muc.ts"
+  ],
+  "kinh": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/VatThuCong.tsx"
+  ],
+  "o": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/nguyen-lieu/vat-trinh-bay.ts",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/tien-trinh-canh.ts",
+    "shared/motion/tim-nguyen-lieu.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "vt": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/vong-lap.tsx"
+  ],
+  "k2": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/chong.tsx"
+  ],
+  "tr": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/KhungKeChuyen.tsx"
+  ],
+  "them": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "shared/motion/boi-canh.ts"
+  ],
+  "_a2": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/Video.tsx",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/mau-youtube.ts"
+  ],
+  "phan": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/so-sanh.tsx",
+    "shared/motion/nguoi-que.ts"
+  ],
+  "bong": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/VatThuCong.tsx"
+  ],
+  "phong": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "shared/motion/mau-chu-autoedit.ts"
+  ],
+  "bx": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/bac-thang.tsx"
+  ],
+  "by": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/bac-thang.tsx"
+  ],
+  "lui": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/bieu-do.tsx"
+  ],
+  "buoc": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/CuonTranh.tsx",
+    "motion/khung/hinh-phong-cach.ts",
+    "shared/motion/danh-muc.ts"
+  ],
+  "nghieng": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/an-du-mo-rong.tsx"
+  ],
+  "nua": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts"
+  ],
+  "xa": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/mau/dam-dong.tsx",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "kep": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/khi-cau-tu-dung.ts",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "nv": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "hien": [
+    "motion/khung/CanhNguyenLieu.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "cacBien": [
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts"
+  ],
+  "lt": [
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/MinhHoaNetTay.tsx"
+  ],
+  "noi": [
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/NguoiQueNguon.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "tiLe": [
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/chung3d.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "tamX": [
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "p2": [
+    "motion/khung/CatGiayMinhHoa.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "shared/motion/phong-cach.ts"
+  ],
+  "gl": [
+    "motion/khung/chung3d.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/mau/bieu-do.tsx"
+  ],
+  "scene": [
+    "motion/khung/chung3d.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts"
+  ],
+  "pos": [
+    "motion/khung/chung3d.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/khung/XeGothic.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "shared/motion/may-quay.ts"
+  ],
+  "lo": [
+    "motion/khung/chung3d.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/so-sanh.tsx"
+  ],
+  "mauNhan": [
+    "motion/khung/chung3d.tsx",
+    "shared/motion/phan-canh.ts"
+  ],
+  "hatGiong": [
+    "motion/khung/chung3d.tsx",
+    "motion/khung/MauYoutube.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/dan-canh-thu.ts"
+  ],
+  "ngauNhien": [
+    "motion/khung/chung3d.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "shared/motion/boi-canh.ts"
+  ],
+  "nhay": [
+    "motion/khung/chung3d.tsx",
+    "motion/mau/bac-thang.tsx"
+  ],
+  "quang": [
+    "motion/khung/chung3d.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/so-nhay.tsx"
+  ],
+  "mat": [
+    "motion/khung/chung3d.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/ho-sau.tsx"
+  ],
+  "myThuat": [
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx"
+  ],
+  "canLeTheoCo": [
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/VeChuTheoMau.tsx"
+  ],
+  "tong": [
+    "motion/khung/ChuSangTao.tsx",
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/hinh-minh-hoa-phang.ts",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VeChuTheoMau.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/nhip-bien-tap.ts",
+    "shared/motion/phan-canh.ts"
+  ],
+  "xong": [
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "BO_CUC": [
+    "motion/khung/ChuVideo.tsx",
+    "shared/motion/khoa.ts"
+  ],
+  "netTay": [
+    "motion/khung/ChuVideo.tsx",
+    "motion/khung/MauYoutube.tsx"
+  ],
+  "can": [
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "shared/motion/mau-youtube.ts"
+  ],
+  "muot": [
+    "motion/khung/chuyen-dong-framesmith.ts",
+    "motion/khung/Video.tsx"
+  ],
+  "size": [
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx"
+  ],
+  "bo": [
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/SanKhauGuong.tsx"
+  ],
+  "vatLieu": [
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/nguyen-lieu/vat-trinh-bay.ts"
+  ],
+  "soi": [
+    "motion/khung/HauKyPhongCachDotHai.tsx",
+    "motion/khung/MauYoutube.tsx"
+  ],
+  "lay": [
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/mau/an-du-mo-rong.tsx"
+  ],
+  "di": [
+    "motion/khung/hinh-phong-cach.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "huong": [
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/con-duong.tsx"
+  ],
+  "u": [
+    "motion/khung/hinh-phong-cach.ts",
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/XeGothic.tsx"
+  ],
+  "children": [
+    "motion/khung/khung-hinh.ts",
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/mau/net-2d.tsx"
+  ],
+  "width": [
+    "motion/khung/khung-hinh.ts",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/ma-mau-rve/quote-card.tsx"
+  ],
+  "height": [
+    "motion/khung/khung-hinh.ts",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/ma-mau-rve/quote-card.tsx"
+  ],
+  "dem": [
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx"
+  ],
+  "the": [
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/mau/bieu-tuong.tsx"
+  ],
+  "da": [
+    "motion/khung/KhungKeChuyen.tsx",
+    "motion/khung/mo-hinh-xe-gothic.ts"
+  ],
+  "lop": [
+    "motion/khung/MauYoutube.tsx",
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "shared/motion/boi-canh.ts"
+  ],
+  "tube": [
+    "motion/khung/MinhHoaNetTay.tsx",
+    "motion/khung/NguoiQueDienAnh.tsx"
+  ],
+  "than": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/dam-dong.tsx",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "bac": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/bac-thang.tsx"
+  ],
+  "luoi": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/bieu-do.tsx"
+  ],
+  "day": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/chong.tsx",
+    "shared/motion/chuyen-canh-thu.ts"
+  ],
+  "truc": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts"
+  ],
+  "dz": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "shared/motion/tien-trinh-canh.ts"
+  ],
+  "tach": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/dam-dong.tsx"
+  ],
+  "nhun": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/nguyen-lieu/DanCanhToHop.tsx"
+  ],
+  "luoi2": [
+    "motion/khung/mo-hinh-xe-gothic.ts",
+    "motion/mau/bieu-do.tsx"
+  ],
+  "sac": [
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx"
+  ],
+  "heSo": [
+    "motion/khung/NguoiQueDienAnh.tsx",
+    "shared/motion/may-quay.ts"
+  ],
+  "nhom": [
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "motion/nguyen-lieu/vat-trinh-bay.ts",
+    "shared/motion/boi-canh.ts"
+  ],
+  "ten": [
+    "motion/khung/NguoiQueNguon.tsx",
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/dong-tac-nguon.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-chu.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/minh-hoa-phang.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/nguoi-que.ts",
+    "shared/motion/nguyen-lieu-phang.ts"
+  ],
+  "anh": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts"
+  ],
+  "url": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/nap-vat-the.ts",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "handle": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "advance": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "vai": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/VatThuCong.tsx",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "model": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/track-thu-vien.ts"
+  ],
+  "song": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "ids": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/nguoi-que-dien-anh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "meta": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "shared/motion/bo-mau-a.ts"
+  ],
+  "clip": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "names": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "shared/motion/track-thu-vien.ts"
+  ],
+  "durationInFrames": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx"
+  ],
+  "khoVatUrl": [
+    "motion/khung/ThuVienHoatHinh.tsx",
+    "motion/khung/Video.tsx"
+  ],
+  "van": [
+    "motion/khung/VatChatLieu.tsx",
+    "motion/khung/VatThuCong.tsx"
+  ],
+  "dinh": [
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/net-2d.tsx"
+  ],
+  "doc": [
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/ma-mau-rve/line-chart.tsx",
+    "motion/ma-mau-rve/progress-steps.tsx",
+    "motion/ma-mau-rve/quote-card.tsx"
+  ],
+  "sang": [
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/mau/con-duong.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/chu.ts"
+  ],
+  "hi": [
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/mau/bieu-do.tsx"
+  ],
+  "hat": [
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/nguyen-lieu/van-chat-lieu.ts",
+    "motion/nguyen-lieu/van-thu-cong.ts",
+    "motion/nguyen-lieu/vat-lieu-tu-dung.ts"
+  ],
+  "shader": [
+    "motion/khung/VatPhongCachDacBiet.tsx",
+    "motion/khung/VatPhongCachDotHai.tsx"
+  ],
+  "cuoi": [
+    "motion/khung/VatPhongCachDotHai.tsx",
+    "motion/mau/so-nhay.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "rgb": [
+    "motion/khung/VatThuCong.tsx",
+    "shared/motion/bo-cuc-code.ts",
+    "shared/motion/cat-giay-minh-hoa.ts"
+  ],
+  "thuTu": [
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/dam-dong.tsx"
+  ],
+  "tb": [
+    "motion/khung/VeChuTheoMau.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "phuDe": [
+    "motion/khung/VeChuTheoMau.tsx",
+    "shared/motion/mau-chu-autoedit.ts"
+  ],
+  "nay": [
+    "motion/khung/VeChuTheoMau.tsx",
+    "motion/mau/so-nhay.tsx"
+  ],
+  "danCanh": [
+    "motion/khung/Video.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx"
+  ],
+  "W2": [
+    "motion/khung/Video.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/chuyen-canh-thu.ts"
+  ],
+  "BO_CUC2": [
+    "motion/khung/Video.tsx",
+    "motion/mau/net-2d.tsx"
+  ],
+  "tyLe": [
+    "motion/khung/Video.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/boi-canh.ts",
+    "shared/motion/chuyen-dong-vat.ts"
+  ],
+  "youtube": [
+    "motion/khung/Video.tsx",
+    "shared/motion/bo-mau-video.ts"
+  ],
+  "props": [
+    "motion/khung/Video.tsx",
+    "motion/Root.tsx"
+  ],
+  "xoay": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bieu-tuong.tsx"
+  ],
+  "chieu": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/bac-thang.tsx",
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/can-bang.tsx",
+    "motion/mau/chong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/mau/so-nhay.tsx",
+    "motion/mau/so-sanh.tsx",
+    "motion/mau/vong-lap.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/chuyen-dong-vat.ts",
+    "shared/motion/may-quay.ts"
+  ],
+  "tha": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "shared/motion/khi-cau-tu-dung.ts"
+  ],
+  "roi": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/ho-sau.tsx"
+  ],
+  "cach": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/chong.tsx"
+  ],
+  "tre": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/net-2d.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "nguong": [
+    "motion/mau/an-du-mo-rong.tsx",
+    "motion/mau/net-2d.tsx"
+  ],
+  "tang": [
+    "motion/mau/bieu-do.tsx",
+    "shared/motion/danh-muc.ts"
+  ],
+  "cat": [
+    "motion/mau/bieu-do.tsx",
+    "shared/motion/danh-muc.ts"
+  ],
+  "qua": [
+    "motion/mau/bieu-do.tsx",
+    "motion/mau/vong-lap.tsx"
+  ],
+  "tho": [
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/ho-sau.tsx"
+  ],
+  "ban": [
+    "motion/mau/bieu-tuong.tsx",
+    "motion/nguyen-lieu/vat-trinh-bay.ts"
+  ],
+  "rung": [
+    "motion/mau/bieu-tuong.tsx",
+    "motion/mau/chu-lon.tsx",
+    "motion/mau/so-nhay.tsx"
+  ],
+  "dich": [
+    "motion/mau/can-bang.tsx",
+    "motion/mau/con-duong.tsx"
+  ],
+  "nhip": [
+    "motion/mau/chong.tsx",
+    "motion/mau/ho-sau.tsx",
+    "motion/mau/vong-lap.tsx"
+  ],
+  "daChon": [
+    "motion/mau/con-duong.tsx",
+    "shared/motion/chu.ts"
+  ],
+  "cot": [
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/net-2d.tsx",
+    "shared/motion/danh-muc.ts"
+  ],
+  "hang": [
+    "motion/mau/dam-dong.tsx",
+    "motion/mau/net-2d.tsx"
+  ],
+  "kt": [
+    "motion/mau/khi-cau-tu-dung.tsx",
+    "motion/nguyen-lieu/BoiCanhNen.tsx"
+  ],
+  "tien": [
+    "motion/mau/net-2d.tsx",
+    "shared/motion/chuyen-canh-thu.ts",
+    "shared/motion/may-quay.ts",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "max": [
+    "motion/mau/net-2d.tsx",
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "chon": [
+    "motion/mau/net-2d.tsx",
+    "shared/motion/dan-canh-thu.ts",
+    "shared/motion/danh-muc.ts"
+  ],
+  "min": [
+    "motion/mau/net-2d.tsx",
+    "shared/motion/chu.ts",
+    "shared/motion/danh-muc.ts"
+  ],
+  "seed": [
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "shared/motion/bo-mau-a.ts"
+  ],
+  "daNha": [
+    "motion/nguyen-lieu/BoiCanhNen.tsx",
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "khungNen": [
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/DanCanhToHop.tsx"
+  ],
+  "daNap": [
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "setDaNap": [
+    "motion/nguyen-lieu/CanhVatKho.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "tep": [
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "shared/motion/dong-tac-nguon.ts"
+  ],
+  "kichThuoc": [
+    "motion/nguyen-lieu/chuan-hoa-vat.ts",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "pose": [
+    "motion/nguyen-lieu/DanCanhToHop.tsx",
+    "motion/nguyen-lieu/NhomVatGhep.tsx"
+  ],
+  "dongTac": [
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "motion/nguyen-lieu/NhomVatGhep.tsx",
+    "shared/motion/vat-ghep.ts"
+  ],
+  "hanhDong": [
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "mesh": [
+    "motion/nguyen-lieu/dong-tac-nguon.ts",
+    "motion/nguyen-lieu/vat-trinh-bay.ts"
+  ],
+  "ngonNgu": [
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/nguoi-que-dien-anh.ts"
+  ],
+  "tiep": [
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "tieuDe": [
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/ma-mau-ngoai.ts",
+    "shared/motion/mau-chu-autoedit.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "loi2": [
+    "shared/motion/bien-tap-dac-biet.ts",
+    "shared/motion/xe-gothic.ts"
+  ],
+  "chuoi": [
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/danh-muc.ts"
+  ],
+  "phienBanKho": [
+    "shared/motion/bo-mau-a.ts",
+    "shared/motion/danh-muc.ts"
+  ],
+  "soCau": [
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/phan-canh.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "cfg": [
+    "shared/motion/bo-mau-video.ts",
+    "shared/motion/mau-rieng.ts",
+    "shared/motion/thu-vien-hoat-hinh.ts"
+  ],
+  "goi": [
+    "shared/motion/boi-canh.ts",
+    "shared/motion/nguyen-lieu-phang.ts"
+  ],
+  "mang": [
+    "shared/motion/cat-giay-minh-hoa.ts",
+    "shared/motion/danh-muc.ts"
+  ],
+  "pd": [
+    "shared/motion/chu.ts",
+    "shared/motion/mau-chu-autoedit.ts"
+  ]
+}

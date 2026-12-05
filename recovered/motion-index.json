@@ -1,0 +1,825 @@
+{
+  "motion/index.ts": [],
+  "motion/khung/BanVeKyThuat3D.tsx": [
+    "BanVeKyThuat3D"
+  ],
+  "motion/khung/BienTapDacBiet.tsx": [
+    "MUC",
+    "dongChu",
+    "Chu",
+    "The",
+    "KetNoi",
+    "SapXep",
+    "DoiChieu",
+    "TuKhoa",
+    "BienTapDacBiet"
+  ],
+  "motion/khung/can-khung-code.ts": [
+    "mayTrenMatBeCode",
+    "baoCanhCode",
+    "baoDienBienCode",
+    "canMayChuTheCode",
+    "canMayCode"
+  ],
+  "motion/khung/CanhBaMauMoi.tsx": [
+    "CanhBaMauMoi_kep",
+    "CanhBaMauMoi_mem",
+    "maVat",
+    "CanhBaMauMoi"
+  ],
+  "motion/khung/CanhBienTap.tsx": [
+    "CanhBienTap_kep",
+    "em",
+    "dinhVi",
+    "ChuBienTap",
+    "CanhBienTap",
+    "NoiDungBienTap"
+  ],
+  "motion/khung/CanhCode.tsx": [
+    "Vat",
+    "MayCodeMoi",
+    "NenCode",
+    "CanhCode"
+  ],
+  "motion/khung/CanhNetVe.tsx": [
+    "noiNet",
+    "CanhNetVe"
+  ],
+  "motion/khung/CanhNguyenLieu.tsx": [
+    "laKieuNguyenLieu",
+    "boTriNguyenLieu",
+    "HOP_PATH",
+    "hopPath",
+    "hopManh",
+    "diemManHinh",
+    "phanCua",
+    "tron16",
+    "pha",
+    "visible",
+    "timTheoMa",
+    "HinhThat",
+    "boCucTruyen",
+    "CanhNguyenLieu",
+    "soNguyenLieuPhang"
+  ],
+  "motion/khung/CatGiayMinhHoa.tsx": [
+    "CatGiayMinhHoa"
+  ],
+  "motion/khung/chung3d.tsx": [
+    "MoiTruong",
+    "MayQuay",
+    "quayQuanh",
+    "San",
+    "GianDen",
+    "Bui",
+    "khoTexture",
+    "textureChu",
+    "NhanChu3D",
+    "hinhThoi",
+    "DAY_VAT",
+    "useVat"
+  ],
+  "motion/khung/ChuSangTao.tsx": [
+    "ChuSangTao"
+  ],
+  "motion/khung/ChuVideo.tsx": [
+    "phongXong",
+    "huaPhong",
+    "usePhong",
+    "TieuDe",
+    "PhuDe"
+  ],
+  "motion/khung/chuyen-dong-framesmith.ts": [
+    "loXoBienTap",
+    "kepBienTap",
+    "mayBienTap"
+  ],
+  "motion/khung/CuonTranh.tsx": [
+    "canhLuc",
+    "CuonTranh"
+  ],
+  "motion/khung/HauKyPhongCachDotHai.tsx": [
+    "laHauKyDotHai",
+    "HauKyPhongCachDotHai_dinh",
+    "HauKyPhongCachDotHai_manh",
+    "taoBangChu",
+    "HauKyPhongCachDotHai"
+  ],
+  "motion/khung/hinh-hoc-code.ts": [
+    "taoHinh"
+  ],
+  "motion/khung/hinh-minh-hoa-phang.ts": [
+    "vongGiay",
+    "bienGiay",
+    "baoLoi",
+    "chieuGiay",
+    "doSauGiay",
+    "hopCacCanhGiay",
+    "khungCanhGiay"
+  ],
+  "motion/khung/hinh-phong-cach.ts": [
+    "hinhTheoPhongCach",
+    "xepKhoi"
+  ],
+  "motion/khung/khung-hinh.ts": [
+    "Khung",
+    "useKhungMotion",
+    "KhungHinhMotion"
+  ],
+  "motion/khung/KhungKeChuyen.tsx": [
+    "KhungKeChuyen_kep",
+    "trich",
+    "KhungKeChuyen"
+  ],
+  "motion/khung/KhungMauVideo.tsx": [
+    "KhungMauVideo"
+  ],
+  "motion/khung/MaMauNgoai.tsx": [
+    "MaMauNgoai"
+  ],
+  "motion/khung/MauYoutube.tsx": [
+    "veNet",
+    "hatGiong",
+    "MauYoutube",
+    "HinhKhoi",
+    "MayDangCu",
+    "HinhPhang"
+  ],
+  "motion/khung/MinhHoaNetTay.tsx": [
+    "MinhHoaNetTay"
+  ],
+  "motion/khung/mo-hinh-xe-gothic.ts": [
+    "taoXeGothic"
+  ],
+  "motion/khung/NguoiQueDienAnh.tsx": [
+    "sac",
+    "NguoiQueDienAnh"
+  ],
+  "motion/khung/NguoiQueNguon.tsx": [
+    "NguoiQueNguon"
+  ],
+  "motion/khung/PhongCachDacBiet.tsx": [
+    "PhongCachDacBiet"
+  ],
+  "motion/khung/SanKhauGuong.tsx": [
+    "SanKhauGuong"
+  ],
+  "motion/khung/ThuVienHoatHinh.tsx": [
+    "giaiPhong",
+    "NhanVat",
+    "CameraThuVien",
+    "ThuVienHoatHinh"
+  ],
+  "motion/khung/VatChatLieu.tsx": [
+    "VatChatLieu"
+  ],
+  "motion/khung/VatPhongCachDacBiet.tsx": [
+    "hatTrenBeMat",
+    "dinh",
+    "dinhHat",
+    "nhieu",
+    "dongDau",
+    "ket",
+    "mauShader",
+    "VatPhongCachDacBiet"
+  ],
+  "motion/khung/VatPhongCachDotHai.tsx": [
+    "laMauChiTietToi",
+    "VatPhongCachDotHai_nhieu",
+    "dau",
+    "cuoi",
+    "manh",
+    "hatMay",
+    "dinhMay",
+    "manhMay",
+    "VatPhongCachDotHai"
+  ],
+  "motion/khung/VatThuCong.tsx": [
+    "VatThuCong"
+  ],
+  "motion/khung/VeChuTheoMau.tsx": [
+    "kyTu",
+    "VeChuTheoMau_nen",
+    "xepDongChu",
+    "VeChuTheoMau"
+  ],
+  "motion/khung/Video.tsx": [
+    "Video_canhLuc",
+    "SanKhau",
+    "ChuSanKhau",
+    "LopPhu",
+    "TiengThu",
+    "SanKhauToHop",
+    "NoiHinhMauRieng",
+    "NoiDungMotion",
+    "MotionVideo"
+  ],
+  "motion/khung/XeGothic.tsx": [
+    "CanhXe",
+    "XeGothic"
+  ],
+  "motion/ma-mau-rve/line-chart.tsx": [
+    "LineChart"
+  ],
+  "motion/ma-mau-rve/progress-steps.tsx": [
+    "ProgressSteps"
+  ],
+  "motion/ma-mau-rve/quote-card.tsx": [
+    "QuoteCard"
+  ],
+  "motion/mau/an-du-mo-rong.tsx": [
+    "an_du_mo_rong_kep",
+    "DayBuoc",
+    "khinhKhiCau",
+    "thapRuiRo",
+    "domino",
+    "binhTichLuy"
+  ],
+  "motion/mau/bac-thang.tsx": [
+    "BUOC_CAO",
+    "RONG_TONG",
+    "luc",
+    "bacThang"
+  ],
+  "motion/mau/bieu-do.tsx": [
+    "RONG",
+    "CAO",
+    "DOAN",
+    "VONG",
+    "bieuDo"
+  ],
+  "motion/mau/bieu-tuong.tsx": [
+    "KimLoai",
+    "Toi",
+    "Quang",
+    "DongHo",
+    "BongDen",
+    "OKhoa",
+    "MucTieu",
+    "KimCuong",
+    "TraiTim",
+    "DiaCau",
+    "DongXu",
+    "DienThoai",
+    "Nao",
+    "bieu_tuong_VAT",
+    "PHANG",
+    "bieuTuong"
+  ],
+  "motion/mau/can-bang.tsx": [
+    "TRU",
+    "DON",
+    "DAY",
+    "canBang"
+  ],
+  "motion/mau/chong.tsx": [
+    "TOI_DA",
+    "chong"
+  ],
+  "motion/mau/chu-lon.tsx": [
+    "DAP",
+    "chuLon"
+  ],
+  "motion/mau/con-duong.tsx": [
+    "O",
+    "GOC",
+    "Den",
+    "Oo",
+    "conDuong"
+  ],
+  "motion/mau/dam-dong.tsx": [
+    "CACH",
+    "damDong"
+  ],
+  "motion/mau/ho-sau.tsx": [
+    "HO_R",
+    "hoSau"
+  ],
+  "motion/mau/index.ts": [
+    "KHO_MAU"
+  ],
+  "motion/mau/khi-cau-tu-dung.tsx": [
+    "duongMem",
+    "Day",
+    "Go",
+    "Gio",
+    "Bao",
+    "KhiCauTuDung",
+    "ChuKhiCauTuDung"
+  ],
+  "motion/mau/net-2d.tsx": [
+    "ep",
+    "tien",
+    "net",
+    "Nhan",
+    "net_2d_San",
+    "net_2d_Vat",
+    "HINH_NET",
+    "KHO_NET_2D"
+  ],
+  "motion/mau/so-nhay.tsx": [
+    "tienDo",
+    "dinhDangSo",
+    "COT",
+    "soNhay"
+  ],
+  "motion/mau/so-sanh.tsx": [
+    "so_sanh_X",
+    "CAO_MAX",
+    "soSanh"
+  ],
+  "motion/mau/vong-lap.tsx": [
+    "R",
+    "Y",
+    "vongLap"
+  ],
+  "motion/nguyen-lieu/BoiCanhNen.tsx": [
+    "Khoi",
+    "DenBoiCanh",
+    "Troi",
+    "DatVaKienTruc",
+    "ThoiTiet",
+    "BoiCanhNen"
+  ],
+  "motion/nguyen-lieu/CanhVatKho.tsx": [
+    "CanhVatKho"
+  ],
+  "motion/nguyen-lieu/chuan-hoa-vat.ts": [
+    "XE_Z_UP",
+    "chuanHoaVat3D"
+  ],
+  "motion/nguyen-lieu/DanCanhToHop.tsx": [
+    "KhongGian",
+    "DanCanhToHop"
+  ],
+  "motion/nguyen-lieu/dong-tac-nguon.ts": [
+    "taoDongTacNguon"
+  ],
+  "motion/nguyen-lieu/nap-vat-the.ts": [
+    "napVatThe3D"
+  ],
+  "motion/nguyen-lieu/NenDong.tsx": [
+    "NenDong"
+  ],
+  "motion/nguyen-lieu/NhomVatGhep.tsx": [
+    "NhomVatGhep"
+  ],
+  "motion/nguyen-lieu/van-chat-lieu.ts": [
+    "kho",
+    "vanChatLieu"
+  ],
+  "motion/nguyen-lieu/van-thu-cong.ts": [
+    "van_thu_cong_kho",
+    "vanThuCong"
+  ],
+  "motion/nguyen-lieu/vat-lieu-tu-dung.ts": [
+    "cache",
+    "vanGiayTuDung",
+    "vatLieuTuDung"
+  ],
+  "motion/nguyen-lieu/vat-trinh-bay.ts": [
+    "taoVatTrinhBay",
+    "datDoMo"
+  ],
+  "motion/Root.tsx": [
+    "MAC_DINH",
+    "Root"
+  ],
+  "shared/mau-motion.ts": [
+    "MAU_MOTION_DAU",
+    "CAC_MAU_MOTION",
+    "nhomMauMotion",
+    "timMauMotion",
+    "hanHopLe",
+    "docQuyenMau",
+    "soHuuMau"
+  ],
+  "shared/motion/ban-ve-ky-thuat-3d.ts": [
+    "MAU_BAN_VE_3D",
+    "BAN_VE_3D_API",
+    "HUONG_DAN_BAN_VE_3D",
+    "duLieuBanVe3D"
+  ],
+  "shared/motion/bien-tap-dac-biet.ts": [
+    "MAU_BIEN_TAP_DAC_BIET",
+    "BIEN_TAP_DAC_BIET_API",
+    "CAC_DANG_BIEN_TAP",
+    "bien_tap_dac_biet_chuan",
+    "bien_tap_dac_biet_chu",
+    "docKeHoachBienTap",
+    "promptBienTapDacBiet",
+    "phanCanhTuBienTap"
+  ],
+  "shared/motion/bo-cuc-code.ts": [
+    "TRINH_BAY_CODE",
+    "mauNenCode",
+    "vungChuTheCode",
+    "tuongPhanCode",
+    "mauChuCode"
+  ],
+  "shared/motion/bo-mau-a.ts": [
+    "API_MAU_A",
+    "PHIEN_BAN_KHO_A",
+    "HAT_GIONG_TOI_DA",
+    "BO_MAU_A",
+    "CO_DOI_CHIEU",
+    "META_CANH_A",
+    "chuanHoaHatGiongMotion",
+    "kiemHatGiongMotion",
+    "hatGiongTuChuoi",
+    "khoaNgauNhienA",
+    "taoBienTheCanhA",
+    "obj",
+    "seed32",
+    "docDauBoMauA",
+    "docBienTheCanhA"
+  ],
+  "shared/motion/bo-mau-video.ts": [
+    "DAU_BO_MAU_VIDEO",
+    "kiemCauTrucBoMau",
+    "docDauMauVideo",
+    "cauHinhTheoMau",
+    "huongDanBoMau"
+  ],
+  "shared/motion/boi-canh.ts": [
+    "BOI_CANH",
+    "MA_BOI_CANH",
+    "laBoiCanh",
+    "laTrongPhong",
+    "DUONG_PHO",
+    "CAC_ANH_SANG",
+    "LUA_CHON_HINH_THUC",
+    "ANH_SANG",
+    "MAU_BOI_CANH",
+    "id",
+    "danVatNen",
+    "vatNenCanDung",
+    "goiYBoiCanh"
+  ],
+  "shared/motion/cat-giay-minh-hoa.ts": [
+    "MAU_CAT_GIAY",
+    "KIEU_CAT_GIAY",
+    "CAT_GIAY_API",
+    "HINH_CAT_GIAY",
+    "mauNenCatGiay",
+    "kiemDuLieuCatGiay",
+    "kiemBoiCanhCatGiay",
+    "kiemDiemTuaCatGiay",
+    "kiemTayCamCatGiay",
+    "HUONG_DAN_CAT_GIAY"
+  ],
+  "shared/motion/cat-giay-nguyen-lieu.ts": [
+    "NGUYEN_LIEU_CAT_GIAY_API",
+    "HUONG_DAN_VAT_GIAY_RIENG",
+    "HUONG_DAN_NGUYEN_LIEU_CAT_GIAY",
+    "THU_VIEN_CAT_GIAY",
+    "__tuongTacCG",
+    "__butCG",
+    "khopCatGiay",
+    "catGiayNhanVat",
+    "catGiayVatRieng",
+    "mocDaoCuCatGiay",
+    "catGiayDaoCu",
+    "catGiayCamDaoCu",
+    "catGiayTuoiCay",
+    "catGiayBoiCanh"
+  ],
+  "shared/motion/chu.ts": [
+    "CHU_MOTION_API",
+    "CHU_THU_VIEN_API",
+    "CAC_CACH_TAO_CHU",
+    "cachTaoChuChoHinh",
+    "chu_doiTuong",
+    "chu_so",
+    "mau",
+    "chu_chon",
+    "docKieu",
+    "docMauChu",
+    "tuongPhanChu",
+    "kiemCachTaoChu",
+    "kiemMaMauChu",
+    "chuyenDongChu",
+    "PHONG_CHU_MOTION",
+    "HUONG_DAN_CHU"
+  ],
+  "shared/motion/chuyen-canh-thu.ts": [
+    "khungNoiCanh",
+    "dangChuyenCanh"
+  ],
+  "shared/motion/chuyen-dong-vat.ts": [
+    "chuyen_dong_vat_kep",
+    "tuTheVat"
+  ],
+  "shared/motion/code-api.ts": [
+    "CODE_API",
+    "CODE_GIOI_HAN",
+    "HUONG_DAN_CODE",
+    "HUONG_DAN_CODE_MOI"
+  ],
+  "shared/motion/dan-canh-thu.ts": [
+    "LUA_CHON_DAN_CANH",
+    "LUA_CHON_CHUYEN_DONG",
+    "CAC_NEN_DONG",
+    "huongDanChuyenDongVat",
+    "docDanCanhThu",
+    "toHopBangApp",
+    "MAU_KHONG_GIAN"
+  ],
+  "shared/motion/danh-muc.ts": [
+    "chuoi",
+    "so",
+    "chon",
+    "mang",
+    "doiTuong",
+    "VAT",
+    "HINH",
+    "QUAN_HE_CANH",
+    "doiBen",
+    "DANH_MUC",
+    "DS_MAU",
+    "danhMucChoAI"
+  ],
+  "shared/motion/dong-tac-nguon.ts": [
+    "DOAN_DONG_TAC",
+    "VAT_CO_DONG_TAC",
+    "dongTacHoTro",
+    "docDongTacNguon"
+  ],
+  "shared/motion/hoat-hinh.ts": [
+    "laKieuHoatHinh",
+    "khungHoatHinh"
+  ],
+  "shared/motion/khi-cau-tu-dung.ts": [
+    "kep",
+    "mem",
+    "trangThaiKhiCau"
+  ],
+  "shared/motion/khoa.ts": [
+    "FPS",
+    "W",
+    "H",
+    "BO_CUC",
+    "PHONG",
+    "NEN",
+    "BANG_NHAN",
+    "DS_MAU_NHAN",
+    "CANH_BAO",
+    "LANH",
+    "bangCho",
+    "MAY_QUAY",
+    "SUONG",
+    "VAT_LIEU_TU_DUNG"
+  ],
+  "shared/motion/ma-mau-ngoai.ts": [
+    "MA_MAU_NGOAI_API",
+    "MA_MAU_NGOAI",
+    "ten",
+    "ids",
+    "CAC_MAU_MA_NGOAI",
+    "timMauMaNgoai",
+    "o",
+    "chu",
+    "chuan",
+    "docKeHoachMaMau",
+    "phanCanhTuMaMau",
+    "rawMaMauDaKiem",
+    "promptMaMau",
+    "react"
+  ],
+  "shared/motion/mau-bien-tap.ts": [
+    "KIEU_BIEN_TAP",
+    "laKieuBienTap",
+    "LOI_KE_BIEN_TAP",
+    "CAC_MAU_BIEN_TAP",
+    "timMauBienTap"
+  ],
+  "shared/motion/mau-chu-autoedit.ts": [
+    "nen",
+    "phong",
+    "moc",
+    "goc",
+    "MAU_CHU_AUTOEDIT"
+  ],
+  "shared/motion/mau-chu.ts": [
+    "mau_chu_moc",
+    "mau_chu_goc",
+    "tao",
+    "MAU_CHU_CO_SAN"
+  ],
+  "shared/motion/mau-ke-chuyen.ts": [
+    "laMauKeChuyen",
+    "vungHinhMau"
+  ],
+  "shared/motion/mau-rieng.ts": [
+    "MAU_RIENG_API",
+    "CAC_NHIP_MAU",
+    "CAC_NOI_MAU",
+    "mau_rieng_doiTuong",
+    "mau_rieng_chuoi",
+    "mau_rieng_chon",
+    "mau_rieng_mau",
+    "docThietKeMauRieng",
+    "docMauRiengDaChot",
+    "taoThietKeMauRieng",
+    "cauHinhMauRieng",
+    "huongDanMauRieng",
+    "apMauRieng"
+  ],
+  "shared/motion/mau-thu-cong.ts": [
+    "HIEU_UNG_CHAT_LIEU",
+    "laHieuUngChatLieu",
+    "coVanThuCong",
+    "CAC_MAU_THU_CONG",
+    "laKieuThuCong",
+    "timMauThuCong",
+    "LOI_KE_THU_CONG"
+  ],
+  "shared/motion/mau-trinh-bay.ts": [
+    "CAC_MAU_TRINH_BAY",
+    "mauTrinhBayCua",
+    "kiemMauTrinhBay",
+    "yeuCauMauTrinhBay"
+  ],
+  "shared/motion/mau-youtube.ts": [
+    "MAU_YOUTUBE_API",
+    "CAC_MAU_YOUTUBE",
+    "timMauYoutube",
+    "apSanKhauMauYoutube",
+    "laMauYoutube3D",
+    "huongDanMauYoutube",
+    "HUONG_DAN_NGUYEN_LIEU_MAU_SAN",
+    "THU_VIEN_NHAN_VAT_MAU_SAN",
+    "nhanVatMauSan",
+    "kiemDuLieuMauYoutube"
+  ],
+  "shared/motion/may-quay.ts": [
+    "memHoaTienDo",
+    "viTriMayQuay"
+  ],
+  "shared/motion/minh-hoa-net-tay.ts": [
+    "MAU_NET_TAY",
+    "KIEU_NET_TAY",
+    "NET_TAY_API",
+    "NEN_NET_TAY",
+    "kiemDuLieuNetTay",
+    "HUONG_DAN_NET_TAY"
+  ],
+  "shared/motion/minh-hoa-phang.ts": [
+    "HINH_MINH_HOA_PHANG",
+    "kiemMinhHoaPhang"
+  ],
+  "shared/motion/nguoi-que-dien-anh.ts": [
+    "MAU_NGUOI_QUE_DIEN_ANH",
+    "NGUOI_QUE_DIEN_ANH_API",
+    "THONG_TIN_NGUOI_QUE_DIEN_ANH",
+    "canKhungDienAnh",
+    "HUONG_DAN_NGUOI_QUE_DIEN_ANH",
+    "HUONG_DAN_RIG_DIEN_ANH",
+    "promptNguoiQueDienAnh",
+    "THU_VIEN_RIG_DIEN_ANH",
+    "__soDA",
+    "__khopDA",
+    "khopNguoiQueDienAnh",
+    "nguoiQueDienAnh",
+    "mocDaoCuDienAnh",
+    "daoCuDienAnh",
+    "__uDA",
+    "__lerpDA",
+    "__poseCuiDA",
+    "__voiDA",
+    "__giuVaoTayDA",
+    "__ketTuongTacDA",
+    "nhatDaoCuDienAnh",
+    "traoDaoCuDienAnh",
+    "kiemDuLieuNguoiQueDienAnh"
+  ],
+  "shared/motion/nguoi-que.ts": [
+    "MAU_NGUOI_QUE",
+    "NEN_NGUOI_QUE",
+    "MUC_NGUOI_QUE",
+    "NHAN_NGUOI_QUE",
+    "THONG_TIN_NGUOI_QUE",
+    "HUONG_DAN_NGUOI_QUE",
+    "HUONG_DAN_HINH_NGUOI_QUE",
+    "kiemDuLieuNguoiQue"
+  ],
+  "shared/motion/nguon-nhan-vat.ts": [
+    "DIEN_MAO_NHAN_VAT",
+    "kiemNguonNhanVat",
+    "dauNguonNhanVat",
+    "docDauNguonNhanVat"
+  ],
+  "shared/motion/nguyen-lieu-nen.ts": [
+    "VAT_NEN"
+  ],
+  "shared/motion/nguyen-lieu-phang.ts": [
+    "nguyen_lieu_phang_manh",
+    "tron",
+    "NGUYEN_LIEU_PHANG",
+    "DAU_NGUYEN_LIEU_PHANG",
+    "timNguyenLieuPhang",
+    "MAU_DUNG_NGUYEN_LIEU",
+    "dungNguyenLieuPhang",
+    "huongDanNguyenLieuPhang"
+  ],
+  "shared/motion/nhip-bien-tap.ts": [
+    "nhip_bien_tap_kep",
+    "nhipBienTap"
+  ],
+  "shared/motion/phan-canh.ts": [
+    "phan_canh_chuoi",
+    "phan_canh_chuan",
+    "chiaCumDuPhong",
+    "docPhanCanh",
+    "dongThoiGian",
+    "lichTieng"
+  ],
+  "shared/motion/phong-cach-dac-biet-dot-hai.ts": [
+    "CAC_PHONG_CACH_DAC_BIET_DOT_HAI",
+    "laKieuPhongCachDotHai",
+    "giuKhungCoDinhPhongCach"
+  ],
+  "shared/motion/phong-cach-dac-biet.ts": [
+    "PHONG_CACH_DAC_BIET_API",
+    "CAC_PHONG_CACH_DAC_BIET",
+    "timPhongCachDacBiet",
+    "huongDanPhongCachDacBiet",
+    "duLieuPhongCachDacBiet"
+  ],
+  "shared/motion/phong-cach.ts": [
+    "CAC_PHONG_CACH_MOTION",
+    "phongCachMotionCua",
+    "kiemPhongCachMotion",
+    "dauPhongCach",
+    "docDauPhongCach"
+  ],
+  "shared/motion/thu-vien-hoat-hinh.ts": [
+    "MAU_THU_VIEN_HOAT_HINH",
+    "THU_VIEN_HOAT_HINH_API",
+    "THU_VIEN_HOAT_HINH",
+    "CAC_SAN_KHAU_THU_VIEN",
+    "thu_vien_hoat_hinh_chu",
+    "kiemCauHinhThuVien",
+    "diem",
+    "docKeHoachThuVien",
+    "tepCanDungThuVien",
+    "kiemVaiXuyenPhan",
+    "nenCanhThuVien",
+    "phanCanhTuThuVien",
+    "promptThuVien"
+  ],
+  "shared/motion/ti-le-khung.ts": [
+    "CAC_TI_LE_MOTION",
+    "tiLeMotionCua",
+    "kiemTiLeMotion",
+    "khungMotion",
+    "DAU_TI_LE_MOTION"
+  ],
+  "shared/motion/tien-trinh-canh.ts": [
+    "kiemDuongXe",
+    "doTienTrinh",
+    "docTienTrinhCanh"
+  ],
+  "shared/motion/tim-nguyen-lieu.ts": [
+    "CAC_CACH_TIM_VAT",
+    "laCachThuMoi",
+    "API_VAT_KHO",
+    "cachTimVatCua",
+    "kiemCachTimVat",
+    "tepHopLe",
+    "docVatKho"
+  ],
+  "shared/motion/track-thu-vien.ts": [
+    "trackThuVien"
+  ],
+  "shared/motion/vat-ghep.ts": [
+    "API_GHEP_VAT",
+    "tuTheVatGhep",
+    "docVatGhep"
+  ],
+  "shared/motion/xe-gothic.ts": [
+    "MAU_XE_GOTHIC",
+    "XE_GOTHIC_API",
+    "HANH_DONG_XE",
+    "GOC_MAY_XE",
+    "docXeGothic",
+    "phanCanhTuXe",
+    "promptXeGothic"
+  ],
+  "shared/types.ts": [
+    "MEDIA_SCHEME",
+    "isLicensedTier",
+    "tierLabelVi",
+    "STT_MODEL_MAC_DINH",
+    "FIX_VCREDIST",
+    "E_FIX_VCREDIST",
+    "E_REVIEW",
+    "DL_HOSTS",
+    "chromiumKhongPhatDuoc",
+    "laXoaAi",
+    "modelCuaKieuChe",
+    "W_NO_META",
+    "W_STT_LOOP",
+    "DEFAULT_SETTINGS"
+  ]
+}

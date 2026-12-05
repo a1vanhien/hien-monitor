@@ -1,0 +1,657 @@
+[
+  {
+    "line": 3396,
+    "kind": "on",
+    "chan": "app:thoat-tra-loi"
+  },
+  {
+    "line": 3404,
+    "kind": "handle",
+    "chan": "ho-tro:danh-sach"
+  },
+  {
+    "line": 3404,
+    "kind": "handle",
+    "chan": "ho-tro:mo-thu-muc"
+  },
+  {
+    "line": 3410,
+    "kind": "on",
+    "chan": "ho-tro:loi-renderer"
+  },
+  {
+    "line": 3676,
+    "kind": "handle",
+    "chan": "auth:login"
+  },
+  {
+    "line": 3684,
+    "kind": "handle",
+    "chan": "auth:status"
+  },
+  {
+    "line": 3684,
+    "kind": "handle",
+    "chan": "auth:logout"
+  },
+  {
+    "line": 8315,
+    "kind": "handle",
+    "chan": "app:thu-mau-motion"
+  },
+  {
+    "line": 8315,
+    "kind": "handle",
+    "chan": "app:info"
+  },
+  {
+    "line": 8319,
+    "kind": "handle",
+    "chan": "power:get"
+  },
+  {
+    "line": 8325,
+    "kind": "handle",
+    "chan": "power:set"
+  },
+  {
+    "line": 8331,
+    "kind": "handle",
+    "chan": "nghe-bang:get"
+  },
+  {
+    "line": 8331,
+    "kind": "handle",
+    "chan": "nghe-bang:set"
+  },
+  {
+    "line": 8332,
+    "kind": "handle",
+    "chan": "paths:get"
+  },
+  {
+    "line": 8332,
+    "kind": "handle",
+    "chan": "paths:choose"
+  },
+  {
+    "line": 8342,
+    "kind": "handle",
+    "chan": "paths:reset"
+  },
+  {
+    "line": 8342,
+    "kind": "handle",
+    "chan": "paths:open"
+  },
+  {
+    "line": 8349,
+    "kind": "handle",
+    "chan": "models:xoaai-status"
+  },
+  {
+    "line": 8349,
+    "kind": "handle",
+    "chan": "models:xoaai-download"
+  },
+  {
+    "line": 8356,
+    "kind": "handle",
+    "chan": "models:xoaai-cancel"
+  },
+  {
+    "line": 8356,
+    "kind": "handle",
+    "chan": "models:xoaai-delete"
+  },
+  {
+    "line": 8357,
+    "kind": "handle",
+    "chan": "models:tachgiong-status"
+  },
+  {
+    "line": 8357,
+    "kind": "handle",
+    "chan": "models:tachgiong-download"
+  },
+  {
+    "line": 8360,
+    "kind": "handle",
+    "chan": "models:tachgiong-cancel"
+  },
+  {
+    "line": 8360,
+    "kind": "handle",
+    "chan": "models:tachgiong-delete"
+  },
+  {
+    "line": 8361,
+    "kind": "handle",
+    "chan": "models:list"
+  },
+  {
+    "line": 8361,
+    "kind": "handle",
+    "chan": "models:download"
+  },
+  {
+    "line": 8368,
+    "kind": "handle",
+    "chan": "speaker-model:status"
+  },
+  {
+    "line": 8368,
+    "kind": "handle",
+    "chan": "speaker-model:download"
+  },
+  {
+    "line": 8372,
+    "kind": "handle",
+    "chan": "speaker-model:cancel"
+  },
+  {
+    "line": 8372,
+    "kind": "handle",
+    "chan": "speaker-model:remove"
+  },
+  {
+    "line": 8373,
+    "kind": "handle",
+    "chan": "models:cancel"
+  },
+  {
+    "line": 8373,
+    "kind": "handle",
+    "chan": "models:use"
+  },
+  {
+    "line": 8376,
+    "kind": "handle",
+    "chan": "logos:recent"
+  },
+  {
+    "line": 8376,
+    "kind": "handle",
+    "chan": "logos:remember"
+  },
+  {
+    "line": 8380,
+    "kind": "handle",
+    "chan": "logos:forget"
+  },
+  {
+    "line": 8383,
+    "kind": "handle",
+    "chan": "models:delete"
+  },
+  {
+    "line": 9412,
+    "kind": "handle",
+    "chan": "voices:st-status"
+  },
+  {
+    "line": 9412,
+    "kind": "handle",
+    "chan": "voices:st-download"
+  },
+  {
+    "line": 9418,
+    "kind": "handle",
+    "chan": "voices:st-cancel"
+  },
+  {
+    "line": 9418,
+    "kind": "handle",
+    "chan": "voices:st-remove"
+  },
+  {
+    "line": 9419,
+    "kind": "handle",
+    "chan": "voices:mh-status"
+  },
+  {
+    "line": 9419,
+    "kind": "handle",
+    "chan": "voices:mh-download"
+  },
+  {
+    "line": 9426,
+    "kind": "handle",
+    "chan": "voices:mh-cancel"
+  },
+  {
+    "line": 9426,
+    "kind": "handle",
+    "chan": "voices:mh-remove"
+  },
+  {
+    "line": 9479,
+    "kind": "handle",
+    "chan": "shell:openPath"
+  },
+  {
+    "line": 9481,
+    "kind": "handle",
+    "chan": "shell:showItem"
+  },
+  {
+    "line": 9483,
+    "kind": "handle",
+    "chan": "shell:openExternal"
+  },
+  {
+    "line": 9495,
+    "kind": "handle",
+    "chan": "files:tempInfo"
+  },
+  {
+    "line": 9498,
+    "kind": "handle",
+    "chan": "files:cleanTemp"
+  },
+  {
+    "line": 9501,
+    "kind": "handle",
+    "chan": "dialog:pickVideo"
+  },
+  {
+    "line": 9515,
+    "kind": "handle",
+    "chan": "dialog:pickImage"
+  },
+  {
+    "line": 9526,
+    "kind": "handle",
+    "chan": "dialog:pickAudio"
+  },
+  {
+    "line": 9540,
+    "kind": "handle",
+    "chan": "dialog:pickVideos"
+  },
+  {
+    "line": 22432,
+    "kind": "handle",
+    "chan": "video:toolkit"
+  },
+  {
+    "line": 22432,
+    "kind": "handle",
+    "chan": "video:xem-che"
+  },
+  {
+    "line": 22438,
+    "kind": "handle",
+    "chan": "video:inspect"
+  },
+  {
+    "line": 22441,
+    "kind": "handle",
+    "chan": "video:nen-xuat-lai"
+  },
+  {
+    "line": 22706,
+    "kind": "handle",
+    "chan": "video:cancel"
+  },
+  {
+    "line": 22706,
+    "kind": "handle",
+    "chan": "video:resume-info"
+  },
+  {
+    "line": 22725,
+    "kind": "handle",
+    "chan": "video:remake-meta"
+  },
+  {
+    "line": 22729,
+    "kind": "handle",
+    "chan": "video:read-review"
+  },
+  {
+    "line": 22733,
+    "kind": "handle",
+    "chan": "video:write-script"
+  },
+  {
+    "line": 22740,
+    "kind": "handle",
+    "chan": "video:nghe-thu-cau"
+  },
+  {
+    "line": 22749,
+    "kind": "handle",
+    "chan": "video:read-cast"
+  },
+  {
+    "line": 22761,
+    "kind": "handle",
+    "chan": "video:write-cast"
+  },
+  {
+    "line": 22795,
+    "kind": "handle",
+    "chan": "video:read-recap"
+  },
+  {
+    "line": 22814,
+    "kind": "handle",
+    "chan": "video:write-recap"
+  },
+  {
+    "line": 22820,
+    "kind": "handle",
+    "chan": "video:recap-txt"
+  },
+  {
+    "line": 22871,
+    "kind": "handle",
+    "chan": "video:import-recap-txt"
+  },
+  {
+    "line": 22894,
+    "kind": "handle",
+    "chan": "video:srt-file"
+  },
+  {
+    "line": 22908,
+    "kind": "handle",
+    "chan": "video:split-srt"
+  },
+  {
+    "line": 22953,
+    "kind": "handle",
+    "chan": "video:import-srt"
+  },
+  {
+    "line": 23043,
+    "kind": "handle",
+    "chan": "video:apply-srt"
+  },
+  {
+    "line": 25270,
+    "kind": "handle",
+    "chan": "projects:list"
+  },
+  {
+    "line": 25270,
+    "kind": "handle",
+    "chan": "projects:get"
+  },
+  {
+    "line": 25276,
+    "kind": "handle",
+    "chan": "projects:update"
+  },
+  {
+    "line": 25276,
+    "kind": "handle",
+    "chan": "projects:delete"
+  },
+  {
+    "line": 25277,
+    "kind": "handle",
+    "chan": "videos:list"
+  },
+  {
+    "line": 25277,
+    "kind": "handle",
+    "chan": "videos:get"
+  },
+  {
+    "line": 25294,
+    "kind": "handle",
+    "chan": "videos:update"
+  },
+  {
+    "line": 25294,
+    "kind": "handle",
+    "chan": "videos:delete"
+  },
+  {
+    "line": 25295,
+    "kind": "handle",
+    "chan": "history:forVideo"
+  },
+  {
+    "line": 25318,
+    "kind": "handle",
+    "chan": "news:list"
+  },
+  {
+    "line": 25378,
+    "kind": "handle",
+    "chan": "update:check"
+  },
+  {
+    "line": 25408,
+    "kind": "handle",
+    "chan": "history:list"
+  },
+  {
+    "line": 25408,
+    "kind": "handle",
+    "chan": "history:stats"
+  },
+  {
+    "line": 25409,
+    "kind": "handle",
+    "chan": "history:get"
+  },
+  {
+    "line": 25413,
+    "kind": "handle",
+    "chan": "history:files"
+  },
+  {
+    "line": 25417,
+    "kind": "handle",
+    "chan": "history:meta"
+  },
+  {
+    "line": 25421,
+    "kind": "handle",
+    "chan": "history:delete"
+  },
+  {
+    "line": 25708,
+    "kind": "handle",
+    "chan": "dl:toolkit"
+  },
+  {
+    "line": 25708,
+    "kind": "handle",
+    "chan": "dl:install-tool"
+  },
+  {
+    "line": 25709,
+    "kind": "handle",
+    "chan": "dl:update-tool"
+  },
+  {
+    "line": 25710,
+    "kind": "handle",
+    "chan": "dl:dir"
+  },
+  {
+    "line": 25710,
+    "kind": "handle",
+    "chan": "dl:choose-dir"
+  },
+  {
+    "line": 25718,
+    "kind": "handle",
+    "chan": "dl:reset-dir"
+  },
+  {
+    "line": 25718,
+    "kind": "handle",
+    "chan": "dl:fetch"
+  },
+  {
+    "line": 25721,
+    "kind": "handle",
+    "chan": "dl:cancel"
+  },
+  {
+    "line": 25721,
+    "kind": "handle",
+    "chan": "dl:open-folder"
+  },
+  {
+    "line": 25730,
+    "kind": "handle",
+    "chan": "chrome:state"
+  },
+  {
+    "line": 25730,
+    "kind": "handle",
+    "chan": "chrome:add"
+  },
+  {
+    "line": 25731,
+    "kind": "handle",
+    "chan": "chrome:rename"
+  },
+  {
+    "line": 25732,
+    "kind": "handle",
+    "chan": "chrome:remove"
+  },
+  {
+    "line": 25732,
+    "kind": "handle",
+    "chan": "chrome:open"
+  },
+  {
+    "line": 25741,
+    "kind": "handle",
+    "chan": "chrome:quit"
+  },
+  {
+    "line": 25741,
+    "kind": "handle",
+    "chan": "chrome:health"
+  },
+  {
+    "line": 26649,
+    "kind": "handle",
+    "chan": "autocut:doc-cu"
+  },
+  {
+    "line": 26649,
+    "kind": "handle",
+    "chan": "autocut:luu"
+  },
+  {
+    "line": 26657,
+    "kind": "handle",
+    "chan": "autocut:tim"
+  },
+  {
+    "line": 26683,
+    "kind": "handle",
+    "chan": "autocut:xuat"
+  },
+  {
+    "line": 26712,
+    "kind": "handle",
+    "chan": "autocut:dung"
+  },
+  {
+    "line": 31616,
+    "kind": "handle",
+    "chan": "motion:audio-dung"
+  },
+  {
+    "line": 31618,
+    "kind": "handle",
+    "chan": "motion:nhap-hang-loat"
+  },
+  {
+    "line": 31636,
+    "kind": "handle",
+    "chan": "motion:mau-rieng"
+  },
+  {
+    "line": 31636,
+    "kind": "handle",
+    "chan": "motion:luu-mau-rieng"
+  },
+  {
+    "line": 31639,
+    "kind": "handle",
+    "chan": "motion:xem-mau-rieng"
+  },
+  {
+    "line": 31644,
+    "kind": "handle",
+    "chan": "motion:dung-xem-mau-rieng"
+  },
+  {
+    "line": 31660,
+    "kind": "handle",
+    "chan": "motion:parts"
+  },
+  {
+    "line": 31676,
+    "kind": "handle",
+    "chan": "motion:failed-parts"
+  },
+  {
+    "line": 31705,
+    "kind": "handle",
+    "chan": "motion:nen-canh"
+  },
+  {
+    "line": 31769,
+    "kind": "handle",
+    "chan": "motion:thu-vien-canh"
+  },
+  {
+    "line": 31769,
+    "kind": "handle",
+    "chan": "motion:dung-xem-mau"
+  },
+  {
+    "line": 31770,
+    "kind": "handle",
+    "chan": "motion:xem-mau-canh"
+  },
+  {
+    "line": 31770,
+    "kind": "handle",
+    "chan": "motion:mau-chu"
+  },
+  {
+    "line": 31771,
+    "kind": "handle",
+    "chan": "motion:kho-rieng"
+  },
+  {
+    "line": 31771,
+    "kind": "handle",
+    "chan": "motion:duyet-canh-rieng"
+  },
+  {
+    "line": 31775,
+    "kind": "handle",
+    "chan": "motion:xem-canh-rieng"
+  },
+  {
+    "line": 31895,
+    "kind": "handle",
+    "chan": "motion:run"
+  },
+  {
+    "line": 31902,
+    "kind": "handle",
+    "chan": "motion:run-many"
+  },
+  {
+    "line": 32016,
+    "kind": "handle",
+    "chan": "motion:cancel"
+  }
+]

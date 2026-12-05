@@ -1,0 +1,7 @@
+[
+  "@napi-rs/**",
+  "**/*.node",
+  "better-sqlite3/**",
+  "onnxruntime-node/**",
+  "sherpa-onnx-win-x64/**"
+]

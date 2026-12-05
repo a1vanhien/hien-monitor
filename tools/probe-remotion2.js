@@ -1,0 +1,11 @@
+const fs = require('fs');
+const path = require('path');
+const s = fs.readFileSync(path.join(__dirname, '..', 'app', 'resources', 'motion', 'bundle', 'bundle.js'), 'utf8');
+const re = /\/\/ (?:NAMESPACE OBJECT|EXTERNAL MODULE|WEBPACK MODULE):\s*(\S+)/g;
+let m;
+const paths = new Set();
+while ((m = re.exec(s))) paths.add(m[1]);
+const list = [...paths].sort();
+console.log('module paths (' + list.length + '):');
+console.log(list.join('\n'));
+fs.writeFileSync(path.join(__dirname, '..', 'recovered', 'remotion-module-paths.txt'), list.join('\n'));

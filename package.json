@@ -1,0 +1,16 @@
+{
+  "name": "hien-monitor",
+  "productName": "Hien-monitor",
+  "version": "1.5.7",
+  "description": "Hien-monitor — biến kịch bản thành video đồ hoạ chuyển động trên máy tính.",
+  "author": "Hien-DEV",
+  "license": "ISC",
+  "private": true,
+  "main": "./out/main/index.js",
+  "scripts": {
+    "rebrand": "node tools/rebrand.js",
+    "build": "node tools/build.js",
+    "verify": "node tools/verify-asar.js",
+    "installer": "node tools/build-installer.js"
+  }
+}

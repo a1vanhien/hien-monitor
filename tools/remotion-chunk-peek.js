@@ -1,0 +1,10 @@
+const fs = require('fs');
+const path = require('path');
+const f = path.join(__dirname, '..', 'app', 'resources', 'motion', 'bundle', '195.bundle.js');
+const s = fs.readFileSync(f, 'utf8');
+console.log('head:', JSON.stringify(s.slice(0, 300)));
+console.log('\ntail:', JSON.stringify(s.slice(-300)));
+const re = /\/\/ (\.\/[^\n]+)\n/g;
+let m; const marks = [];
+while ((m = re.exec(s))) marks.push(m[1]);
+console.log('\npath comments:', marks.length, marks.slice(0, 10));

@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+src-asar/node_modules/
+project/node_modules/
+
+# Build output
+dist/
+asar-staging/
+extract/
+
+# The unpacked application (built by `npm run build`)
+app/
+
+# Packed asar snapshots — regenerate with `node tools/pack-asar.js`
+*.asar
+*.asar.bak
+*.blockmap
+
+# Original installers — never pushed to the repository
+*.exe
+*.msi
+*.7z
+*.yml.bak
+
+# Backups
+*.orig
+*.bak
+*.backup
+
+# The website lives in its own repository
+vanhiendev/
+
+# Local logs and scratch files
+*.log
+.tmp-*
+cookies.txt
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

@@ -1,0 +1,56 @@
+# electron-builder — đóng gói bản cài đặt NSIS cho Hien-monitor.
+#
+# Bản này được build theo chế độ `--prepackaged`: electron-builder KHÔNG
+# tự build lại từ TypeScript, mà chỉ đóng gói thư mục `dist/win-unpacked`
+# đã được chuẩn bị sẵn (xem `tools/build-installer.js`).
+#
+# Nhờ vậy app chạy đúng bundle đã được sửa tay (đổi thương hiệu, đổi hub
+# URL, đổi scheme URL, đổi tên database) mà không cần cài lại toàn bộ
+# dependency gốc.
+
+appId: ap.vn.hien.monitor
+productName: Hien-monitor
+copyright: Copyright © 2026 Hien-DEV
+
+# Phiên bản Electron của bản gốc (xem `project/package.json`). Bắt buộc vì
+# bản build này dùng chế độ `--prepackaged` — electron-builder không tự
+# dò được phiên bản Electron từ node_modules.
+electronVersion: 33.2.0
+
+directories:
+  output: dist
+  buildResources: build-resources
+
+# --- Chỉ NSIS: đủ cho người dùng Windows, không cần đóng gói macOS/Linux.
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Hien-monitor
+  # Không cài tự động trình theo dõi crash (tránh phần mềm thừa).
+  differentialPackage: false
+  artifactName: Hien-monitor-Setup-${version}.${ext}
+
+# Không sinh blockmap / publish — bản cập nhật tự quản lý sau này.
+publish: null
+generateUpdatesFilesForAllChannels: false
+
+# --- Ghi đè: giữ đúng tên file đã đóng gói sẵn.
+win:
+  executableName: Hien-monitor
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Hien-monitor-Setup-${version}.${ext}
+  # Không cần ký số ở bản này.
+  signAndEditExecutable: false
+
+# --- Không đụng tới asar: file đã được đóng gói sẵn trong `app/`.
+asar: false
+compression: normal
+removePackageScripts: true
+buildDependenciesFromSource: false
