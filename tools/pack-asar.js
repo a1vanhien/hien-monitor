@@ -40,6 +40,8 @@ async function main() {
     ['preload.index.js', 'out/preload/index.js'],
     ['motion-code-worker.js', 'out/main/motion-code-worker.js'],
     ['renderer.index.js', 'out/renderer/assets/index-d8fd45-X.js'],
+    // Module tự sửa tham số hình học (main/index.js require tương đối)
+    ['tu-sua-tham-so.js', 'out/main/tu-sua-tham-so.js'],
   ];
   for (const [src, dst] of mapping) {
     const p = path.join(RECOVERED, src);

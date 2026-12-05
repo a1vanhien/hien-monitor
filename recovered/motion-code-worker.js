@@ -5,6 +5,29 @@ require("path");
 require("url");
 require("fs");
 require("async_hooks");
+/**
+ * Nhật ký riêng của worker.
+ *
+ * App có thể bị treo ở bước "kiểm tra chuyển động do AI thiết kế" — lúc đó
+ * người dùng chỉ thấy thanh tiến độ đứng yên, không biết đang ở đâu. Nhật
+ * ký này ghi lại từng mốc (bắt đầu, xong từng cảnh, kích thước dữ liệu
+ * gửi về) để biết chính xác nó đang kẹt ở đâu.
+ */
+const _ghiNhatKy = (() => {
+  const t = require("path").join(require("os").tmpdir(), "hien-worker-code.log");
+  try {
+    require("fs").writeFileSync(t, `--- worker moi ${new Date().toISOString()} ---\n`);
+  } catch {}
+  return (m) => {
+    try {
+      require("fs").appendFileSync(t, `${new Date().toISOString()} ${m}\n`);
+    } catch {}
+  };
+})();
+_ghiNhatKy("worker khoi dong");
+process.on("exit", (c) => _ghiNhatKy("worker exit " + c));
+process.on("uncaughtException", (e) => _ghiNhatKy("UNCAUGHT " + (e && e.stack)));
+process.on("unhandledRejection", (e) => _ghiNhatKy("UNHANDLED " + (e && e.stack)));
 const q = (n) => {
     if (!n || typeof n != "object" || Array.isArray(n)) throw new Error("Cấu trúc cần đối tượng JSON.");
     return n;
@@ -222,7 +245,31 @@ async function x(n, r, h) {
   return (h?.(1), C);
 }
 const J = _.workerData.phanCanh?.cachTaoHinh === "ai-cau-truc" ? x : i.dungKhungCodeTrongMay;
-J(_.workerData.phanCanh, _.workerData.moc, (n) => _.parentPort.postMessage({kieu: "tien-do", p: n})).then(
-  (n) => _.parentPort.postMessage({kieu: "xong", data: n}),
-  (n) => _.parentPort.postMessage({kieu: "loi", loi: n instanceof Error ? n.message : String(n)}),
+_ghiNhatKy(
+  "bat dau: cachTaoHinh=" +
+    (_.workerData.phanCanh?.cachTaoHinh || "?") +
+    " soCanh=" +
+    (_.workerData.phanCanh?.canh?.length ?? "?") +
+    " mocTong=" +
+    (_.workerData.moc?.tong ?? "?"),
+);
+let _dem = 0;
+J(
+  _.workerData.phanCanh,
+  _.workerData.moc,
+  (n) => {
+    _dem++;
+    if (_dem <= 5 || _dem % 20 === 0)
+      _ghiNhatKy("tien-do " + (n * 100).toFixed(0) + "% (lan " + _dem + ")");
+    _.parentPort.postMessage({kieu: "tien-do", p: n});
+  },
+).then(
+  (n) => {
+    _ghiNhatKy("XONG canh=" + (n?.canh?.length ?? "?"));
+    _.parentPort.postMessage({kieu: "xong", data: n});
+  },
+  (n) => {
+    _ghiNhatKy("LOI " + (n instanceof Error ? n.message : String(n)));
+    _.parentPort.postMessage({kieu: "loi", loi: n instanceof Error ? n.message : String(n)});
+  },
 );

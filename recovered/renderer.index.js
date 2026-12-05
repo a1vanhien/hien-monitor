@@ -33801,6 +33801,11 @@ const th = {
     selfCheckMax: 1,
     gpuEncode: !0,
     nenCpu: "gon",
+    /**
+     * Xoá đoạn chat app tạo ra trên Gemini/ChatGPT khi xong việc.
+     * Mặc định BẬT — sidebar không bị chất đống chat rác.
+     */
+    xoaChatSauKhiXong: !0,
     targetHeight: 0,
     maskBlur: 60,
     maskKind: "xoa",
@@ -38293,6 +38298,24 @@ function Yp({
                 a.jsx("option", {value: 2, children: "2"}),
                 a.jsx("option", {value: 3, children: "3"}),
                 a.jsx("option", {value: 4, children: "4"}),
+              ],
+            }),
+          }),
+          a.jsx(Q, {
+            label: "Dọn chat sau khi xong",
+            children: a.jsxs("label", {
+              className: "ctrl-hint",
+              style: {display: "flex", alignItems: "center", gap: 8, cursor: "pointer"},
+              children: [
+                a.jsx("input", {
+                  type: "checkbox",
+                  "aria-label": "Xoá đoạn chat khi xong",
+                  checked: n.xoaChatSauKhiXong !== !1,
+                  onChange: (w) => e({xoaChatSauKhiXong: w.target.checked}),
+                }),
+                a.jsx("span", {
+                  children: "Xoá đoạn chat app tạo ra trên Gemini / ChatGPT khi xong việc",
+                }),
               ],
             }),
           }),
