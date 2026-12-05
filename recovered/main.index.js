@@ -5144,7 +5144,18 @@ function ot(n, t) {
     )
     .run(n, JSON.stringify(t));
 }
-const Zp = '#prompt-textarea, [data-composer-markdown][contenteditable="true"]';
+/**
+ * Ô soạn của ChatGPT.
+ *
+ * ChatGPT hay đổi giao diện. Khi đã đăng nhập thì ô soạn là
+ * `#prompt-textarea`; nhưng ở chế độ KHÁCH (không cần đăng nhập vẫn chat
+ * được) ChatGPT lại dùng một `textarea` riêng tên `mobile-composer-prompt`
+ * với aria-label "Chat with ChatGPT". Trước đây app chỉ biết selector cũ
+ * nên tưởng trang đang ở màn đăng nhập và báo lỗi, dù người dùng chat
+ * khách vẫn dùng được. Nay liệt kê cả hai.
+ */
+const Zp =
+  '#prompt-textarea, textarea#mobile-composer-prompt, [data-composer-markdown][contenteditable="true"]';
 function y1(n, t) {
   return t || n;
 }
@@ -5184,15 +5195,39 @@ async function xn(n, t) {
         ? 'div.ql-editor[contenteditable="true"]'
         : 'textarea[aria-label="Enter a prompt"]';
   if (await n.locator(a).first().isVisible().catch(() => !1)) return;
-  if (
-    await n
+  /**
+   * Chỉ coi là "màn đăng nhập" khi thực sự có một FORM đăng nhập che màn
+   * hình, chứ không phải khi trang chỉ có nút "Log in" ở góc trên.
+   *
+   * ChatGPT và Gemini đều hiện nút "Log in" ở góc phải ngay cả khi đang
+   * chat khách (không cần đăng nhập). Trước đây app thấy nút đó là tưởng
+   * màn hình đang ở trạng thái đăng nhập và báo lỗi dừng lượt chạy — dù
+   * người dùng hoàn toàn có thể chat. Nay chỉ báo lỗi khi trang thật sự
+   * đang đòi đăng nhập: có ô nhập mật khẩu / biểu mẫu đăng nhập hiện ra,
+   * hoặc URL đã nằm trong trang đăng nhập.
+   */
+  const coFormDangNhap = await n
+    .locator(
+      'form input[type="password"], dialog input[type="password"], [role="dialog"] input[type="email"], form[action*="signin"] input[type="email"], form[action*="login"] input[type="email"]',
+    )
+    .filter({visible: !0})
+    .count()
+    .catch(() => 0);
+  if (coFormDangNhap > 0) throw Pg(e);
+  /**
+   * Google AI Studio bắt buộc đăng nhập Google: nút "ServiceLogin" / link
+   * accounts.google.com mở ra là trang đăng nhập thật, nên vẫn phải báo lỗi.
+   */
+  if (t === "aistudio") {
+    const coGoogle = await n
       .locator(
-        'a[href*="ServiceLogin"], a[href*="accounts.google.com"], a[href*="/signin"], button[data-testid="login-button"], a[href*="/auth/login"], button[data-testid="signup-button"]',
+        'a[href*="ServiceLogin"], a[href*="accounts.google.com"], button[data-testid="login-button"], button[data-testid="signup-button"]',
       )
       .filter({visible: !0})
       .count()
-  )
-    throw Pg(e);
+      .catch(() => 0);
+    if (coGoogle > 0) throw Pg(e);
+  }
   if (t === "aistudio" && i.hostname === "aistudio.google.com" && i.pathname.startsWith("/onboarding"))
     throw HienLoiDangNhap(
       "Google AI Studio đang ở màn chào mừng lần đầu. Trong khối Trình duyệt (Chrome), chọn đúng hồ sơ rồi bấm Mở/Login. Trên Google AI Studio, đọc và tự xác nhận điều kiện sử dụng, sau đó bấm Chạy tiếp trong app.",
@@ -5496,7 +5531,7 @@ async function N1(n) {
         e.trangAi === "deepseek"
           ? 'textarea[name="search"]'
           : e.trangAi === "chatgpt"
-            ? '#prompt-textarea, [data-composer-markdown][contenteditable="true"]'
+            ? Zp
             : e.trangAi === "gemini"
               ? 'div.ql-editor[contenteditable="true"]'
               : 'textarea[aria-label="Enter a prompt"]';
