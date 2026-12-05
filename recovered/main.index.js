@@ -2501,6 +2501,30 @@ function migrateDb(n) {
     console.error("[db] không chuyển được dữ liệu cũ:", e);
   }
 }
+/**
+ * Move the whole user-data folder to the new app name.
+ *
+ * Electron derives `userData` from the `name` field of `package.json`, so
+ * the renamed build writes to `%APPDATA%\Hien-monitor` instead of
+ * `%APPDATA%\tungdv-motion`. The old folder is renamed once, on the first
+ * start of the renamed build, so the projects, videos and settings of the
+ * user are not lost.
+ *
+ * The move is skipped when the new folder already exists — the user's data
+ * is never overwritten.
+ */
+function migrateUserDataDir() {
+  const cu = N.app.getPath("appData"),
+    cuCu = f.join(cu, "tungdv-motion"),
+    cuMoi = f.join(cu, "Hien-monitor");
+  if (!g.existsSync(cuCu) || g.existsSync(cuMoi)) return;
+  try {
+    g.renameSync(cuCu, cuMoi);
+    console.log("[app] đã chuyển thư mục dữ liệu sang Hien-monitor");
+  } catch (e) {
+    console.error("[app] không chuyển được thư mục dữ liệu:", e);
+  }
+}
 function kn() {
   if (ch) return ch;
   const n = N.app.getPath("userData");
@@ -32085,6 +32109,7 @@ async function DI(n) {
   N.app.exit(a);
 }
 let qt = null;
+migrateUserDataDir();
 N.app.commandLine.appendSwitch("disable-accelerated-video-decode");
 N.app.commandLine.appendSwitch("disable-direct-composition-video-overlays");
 process.env.TUNGDV_GPU === "1"

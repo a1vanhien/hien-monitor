@@ -17,8 +17,14 @@ const asar = require('@electron/asar');
 const ROOT = path.join(__dirname, '..');
 const ASAR = path.join(ROOT, 'app', 'resources', 'app.asar');
 
-/** Chuỗi KHÔNG được còn xuất hiện. */
-const FORBIDDEN = ['TungDV Motion', 'tungdv-motion', 'tungdvmotion', 'https://tungdv.com'];
+/**
+ * Chuỗi KHÔNG được còn xuất hiện.
+ *
+ * `tungdv-motion` không nằm ở đây: tên thư mục dữ liệu người dùng cũ được
+ * giữ lại có chủ đích, để `migrateUserDataDir()` nhận biết thư mục cần
+ * chuyển sang `Hien-monitor` khi chạy lần đầu.
+ */
+const FORBIDDEN = ['TungDV Motion', 'tungdvmotion', 'https://tungdv.com'];
 
 /** Chuỗi BẮT BUỘC phải xuất hiện — theo từng file. */
 const REQUIRED = {
@@ -43,12 +49,15 @@ const REQUIRED = {
  *    cài đặt trong localStorage của bản cũ, giữ nguyên để không mất tuỳ chọn.
  *  - `tungdv.db` — tên file SQLite cũ, dùng để nhận biết dữ liệu cần
  *    migrate sang `hien-monitor.db`.
+ *  - `tungdv-motion` — tên thư mục dữ liệu người dùng cũ, dùng để nhận biết
+ *    thư mục cần chuyển sang `Hien-monitor` khi chạy lần đầu.
  */
 const ALLOWED = [
   'tungdv.motion.',
   'tungdv.guideRail.',
   'tungdv.canhKhung.',
   'tungdv.db',
+  'tungdv-motion',
 ];
 
 /**
