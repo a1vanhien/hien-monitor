@@ -449,7 +449,7 @@ function $f(n) {
     u.useEffect(() => {
       if (!t) return;
       const h = e.current;
-      (h?.scrollTo({top: 0}), h?.querySelector(".guide-rail-body")?.scrollTo({top: 0}));
+      (h?.scrollTo?.({top: 0}), h?.querySelector(".guide-modal-body")?.scrollTo({top: 0}));
       const o = h?.querySelector('[data-guide-id="bao-loi"] h4 button');
       t.giuFocus || o?.focus({preventScroll: !0});
     }, [t]),
@@ -8196,7 +8196,7 @@ var h0 = Yd.exports,
 ((Dr.createRoot = Cm.createRoot), (Dr.hydrateRoot = Cm.hydrateRoot));
 const o0 = "app-media";
 function l0(n) {
-  return n === "PRO" ? "Pro" : n === "BASIC" ? "Cơ bản" : "Chưa có gói";
+  return n === "PRO" ? "Pro" : n === "BASIC" ? "Cơ bản" : "Miễn phí (dùng thử)";
 }
 const Tm = {label: "⬇ Tải bộ Visual C++ (Microsoft)", url: "https://aka.ms/vs/17/release/vc_redist.x64.exe"},
   Mm = "[E_FIX_VCREDIST]";
@@ -9220,6 +9220,18 @@ function y0({kickReason: n}) {
               a.jsx("span", {children: "Đồ hoạ chuyển động"}),
             ],
           }),
+          a.jsxs("div", {
+            className: "login-note",
+            style: {textAlign: "left", marginTop: 14},
+            children: [
+              a.jsx("b", {children: "Tài khoản mới có gói miễn phí dùng thử có thời hạn."}),
+              a.jsx("p", {
+                style: {margin: "6px 0 0"},
+                children:
+                  "Gói miễn phí dùng được các mẫu có sẵn và kho hoạt hình thư viện trong thời gian dùng thử. Muốn mở khoá toàn bộ mẫu thì liên hệ quản trị viên.",
+              }),
+            ],
+          }),
           a.jsx("div", {
             className: "login-foot",
             children: "🔒 Đăng nhập an toàn qua Google OAuth — không lưu mật khẩu.",
@@ -9232,7 +9244,17 @@ function y0({kickReason: n}) {
 function k0({auth: n, onStatus: e}) {
   const [t, i] = u.useState(!1),
     [h, o] = u.useState(""),
-    l = n.productUrl || "https://vanhiendev.ap.vn/products/hien-monitor",
+    /**
+     * The "buy" destination.
+     *
+     * There is no automatic checkout yet, so the app sends the visitor to
+     * the support mailbox instead of a checkout page. The product page is
+     * kept as a fallback for the case where the address is not known.
+     */
+    l =
+      n.supportUrl ||
+      "mailto:a1vanhien@gmail.com?subject=" +
+        encodeURIComponent("Hien-monitor — nâng cấp gói"),
     r = async () => {
       (i(!0), o(""));
       try {
@@ -9271,6 +9293,8 @@ function k0({auth: n, onStatus: e}) {
                 : "Bạn cần mua Hien-monitor để sử dụng phần mềm.",
               " ",
               "Tất cả mẫu hiện tại đi kèm miễn phí.",
+              " ",
+              "Cổng thanh toán tự động đang được xây dựng — nút bên dưới sẽ mở email hỗ trợ.",
             ],
           }),
           a.jsxs("div", {
@@ -9302,12 +9326,12 @@ function k0({auth: n, onStatus: e}) {
                 .then((c) => {
                   c.ok ||
                     o(
-                      "Chưa mở được trình duyệt. Hãy vào vanhiendev.ap.vn để mua Hien-monitor bằng tài khoản Google này.",
+                      "Chưa mở được trình duyệt. Hãy vào vanhiendev.ap.vn để liên hệ hỗ trợ nâng cấp Hien-monitor bằng tài khoản Google này.",
                     );
                 })
                 .catch(() =>
                   o(
-                    "Chưa mở được trình duyệt. Hãy vào vanhiendev.ap.vn để mua Hien-monitor bằng tài khoản Google này.",
+                    "Chưa mở được trình duyệt. Hãy vào vanhiendev.ap.vn để liên hệ hỗ trợ nâng cấp Hien-monitor bằng tài khoản Google này.",
                   ),
                 );
             },
@@ -26218,8 +26242,33 @@ function Zn(n) {
 function ak(n) {
   return n === null || (typeof n == "string" && Number.isFinite(Date.parse(n)) && Date.parse(n) > Date.now());
 }
+/**
+ * The templates a FREE (trial) account may use.
+ *
+ * Hien-monitor ships three free samples of the React Video Editor
+ * ("mã mẫu có sẵn") plus the built-in cartoon library. Everything else is
+ * part of the paid tiers and stays locked until the account is upgraded.
+ */
+const HiMauMienPhi = ["rve-progress-steps", "rve-line-chart", "rve-quote-card"];
+function HiLaMauMienPhi(n) {
+  return typeof n == "string" && (HiMauMienPhi.includes(n) || n === Jn);
+}
+/**
+ * Whether the signed-in account may use the template `e`.
+ *
+ * The paid tiers (BASIC / PRO) may use every template. The FREE trial is
+ * limited to the free samples — the other templates stay behind the
+ * upgrade prompt.
+ */
 function Ui(n, e) {
-  return n.loggedIn && n.licensed === !0 && !!Zn(e) && ak(n.expiresAt ?? null);
+  if (!n.loggedIn || n.licensed !== !0 || !Zn(e) || !ak(n.expiresAt ?? null)) return !1;
+  const t = (n.tier || "FREE").toUpperCase();
+  /**
+   * The paid tiers (BASIC / PRO) may use every template. The FREE trial is
+   * limited to the free samples — the other templates stay behind the
+   * upgrade prompt.
+   */
+  return t !== "FREE" || HiLaMauMienPhi(e);
 }
 const Pc = "ai-tu-chon",
   Ki = "mau-du-an";
@@ -31446,8 +31495,20 @@ function Av({mau: n, auth: e, onStatus: t, onClose: i, onOwned: h}) {
     }
   }
   async function x() {
+    /**
+     * The "buy" call to action.
+     *
+     * There is no automatic checkout yet, so the app opens the visitor's
+     * mail client with a pre-filled subject instead of a checkout page. The
+     * template name is included so the support team knows which plan is
+     * being asked about.
+     */
+    const supportUrl =
+      e.supportUrl ||
+      "mailto:a1vanhien@gmail.com?subject=" +
+        encodeURIComponent(`Hien-monitor — nâng cấp gói (${n.ten})`);
     try {
-      const k = await qn.openExternal(`https://vanhiendev.ap.vn${n.duongMua}`);
+      const k = await qn.openExternal(supportUrl);
       A.current && !k.ok && c(`Chưa mở được trình duyệt. Bạn có thể truy cập ${k.url}`);
     } catch (k) {
       A.current && c(fl(k));
@@ -31472,7 +31533,7 @@ function Av({mau: n, auth: e, onStatus: t, onClose: i, onOwned: h}) {
         }),
         a.jsx("p", {
           children:
-            "Các mẫu hiện tại đi kèm Hien-monitor, không thu phí riêng. Mua ứng dụng bằng tài khoản Google này rồi quay lại kiểm tra quyền.",
+            "Các mẫu hiện tại đi kèm Hien-monitor, không thu phí riêng. Cổng thanh toán tự động đang được xây dựng — trong lúc đó hãy gửi email hỗ trợ để được nâng cấp gói.",
         }),
         r && a.jsx(Mn, {text: r}),
         s && a.jsx("p", {role: "status", children: s}),
@@ -33495,8 +33556,30 @@ const Rv = new Set(["BV421_vivn_streaming", "BV074_streaming", "BV075_streaming"
 function Ze(n) {
   return Rv.has(n.id) ? `${n.name}  ⭐ Phổ biến` : n.name;
 }
+/**
+ * The AI backends the app can drive through Chrome.
+ *
+ * `aistudio` is the only one that forces a Google sign-in — Gemini, ChatGPT
+ * and DeepSeek all answer as a guest. The flags let the UI say so up front
+ * instead of letting the user hit the login wall mid-run.
+ */
 const Tp = {aistudio: "Google AI Studio", gemini: "Gemini", chatgpt: "ChatGPT", deepseek: "DeepSeek"},
-  Lv = ["aistudio", "gemini", "chatgpt", "deepseek"];
+  Lv = ["aistudio", "gemini", "chatgpt", "deepseek"],
+  /**
+   * Label for the picker: it spells out whether the backend needs a login.
+   */
+  TpChon = {
+    aistudio: "Google AI Studio ⭐ — cần đăng nhập Google",
+    gemini: "Gemini — không cần đăng nhập",
+    chatgpt: "ChatGPT — không cần đăng nhập",
+    deepseek: "DeepSeek — không cần đăng nhập",
+  };
+/**
+ * Whether this AI can be used without signing in.
+ */
+function HienCanDangNhap(n) {
+  return Iv(n) === "aistudio";
+}
 function Iv(n) {
   return n === "chatgpt" || n === "deepseek" ? n : n === "gemini" || n === "google" ? "gemini" : "aistudio";
 }
@@ -34968,7 +35051,7 @@ function _p({
           style: {marginTop: 4, color: f.loggedIn ? "var(--ok, #16a34a)" : "var(--warn)"},
           children: f.error
             ? `❌ ${f.error}`
-            : `${f.connected ? "✓ nối được Chrome" : "✗ chưa nối được"} · ${f.loggedIn ? "✓ trang AI sẵn sàng" : "⚠ mở Google AI Studio hoặc Gemini và đăng nhập Google"} · ${f.trangAi ? `đang ở ${Tp[f.trangAi]}` : `đang ở: ${f.title || f.url || "trang khác"}`}`,
+            : `${f.connected ? "✓ nối được Chrome" : "✗ chưa nối được"} · ${f.loggedIn ? "✓ trang AI sẵn sàng" : "⚠ mở Google AI Studio hoặc Gemini (không cần đăng nhập, nhưng đăng nhập sẽ ổn định hơn)"} · ${f.trangAi ? `đang ở ${Tp[f.trangAi]}` : `đang ở: ${f.title || f.url || "trang khác"}`}`,
         }),
       j && a.jsx("div", {className: "hint", style: {marginTop: 4}, children: j}),
       D && a.jsx("div", {className: "hint", style: {marginTop: 4, color: "var(--err)"}, children: D}),
@@ -34987,7 +35070,7 @@ function _p({
               className: "hint",
               style: {margin: "4px 0 8px"},
               children: P
-                ? "Mỗi hồ sơ gắn MỘT tài khoản: app tự cấp cổng debug riêng + thư mục login riêng. Thêm xong bấm 🌐 Mở/Login rồi đăng nhập một lần."
+                ? "Mỗi hồ sơ gắn MỘT tài khoản: app tự cấp cổng debug riêng + thư mục login riêng. Thêm xong bấm 🌐 Mở/Login. Gemini/ChatGPT cho chat không cần đăng nhập, nhưng đăng nhập một lần sẽ ổn định hơn (không giới hạn lượt, không bị CAPTCHA)."
                 : "Chỉ đổi tên hiển thị. Cổng và thư mục login giữ nguyên ⇒ không phải đăng nhập lại.",
             }),
             a.jsxs("div", {
@@ -38185,11 +38268,18 @@ function Yp({
             children: a.jsx(ri, {
               ten: "Bộ AI phân cảnh",
               value: Dh(n),
-              ds: Lv.map((w) => ({ma: w, ten: Tp[w] + (w === "aistudio" ? " ⭐" : "")})),
+              ds: Lv.map((w) => ({ma: w, ten: TpChon[w]})),
               onChange: (w) => e({translateEngine: w, aiBackend: w}),
             }),
           }),
-          a.jsx(_p, {value: n.chromeProfileId || "", dichTaiKhoan: n.dichTaiKhoan, onChonHoSo: e, hint: ""}),
+          a.jsx(_p, {
+            value: n.chromeProfileId || "",
+            dichTaiKhoan: n.dichTaiKhoan,
+            onChonHoSo: e,
+            hint: HienCanDangNhap(Dh(n))
+              ? "Google AI Studio cần đăng nhập Google. Nếu hồ sơ Chrome chưa đăng nhập, app tự chuyển sang Gemini (không cần đăng nhập) và hỏi lại."
+              : "",
+          }),
           a.jsx(Q, {
             label: "Số phần/video cùng lúc",
             children: a.jsxs("select", {
@@ -41999,6 +42089,12 @@ const Md = [
       when: (n) => (W(n) === "dich" || W(n) === "phude") && H6(n) === "gemini",
     },
     {
+      id: "bo-ai-dang-nhap",
+      title: "🌐 Bộ AI nào cần đăng nhập?",
+      body: "Hai bộ AI cạnh nhau trong ô «Bộ AI phân cảnh»: Google AI Studio (⭐) bắt buộc đăng nhập Google; Gemini / ChatGPT / DeepSeek chat được ngay cả khi chưa đăng nhập. Chọn bộ không cần đăng nhập thì app chạy được ngay với hồ sơ Chrome mới. Nếu đang chọn Google AI Studio mà hồ sơ chưa đăng nhập, app tự chuyển sang Gemini và hỏi lại — lượt chạy không bị dừng.",
+      when: () => !0,
+    },
+    {
       id: "thu-nghiem",
       warn: !0,
       title: "Bản thử nghiệm — còn có thể lỗi",
@@ -42366,7 +42462,7 @@ function G6({cfg: n, noiDung: e, khoaLuu: t = "hien.guideRail"}) {
       } catch {}
     }, [r, h]));
   const s = $f(() => {
-      (l(!0), c((v) => ({...v, [st]: !0})));
+      c((v) => ({...v, [st]: !0}));
     }),
     m = Qf(e ?? I6(n)),
     A = s.yeuCau ? [m.find((v) => v.id === st), ...m.filter((v) => v.id !== st)] : m,
@@ -42374,119 +42470,184 @@ function G6({cfg: n, noiDung: e, khoaLuu: t = "hien.guideRail"}) {
     b = A.length > 0 && A.every((v, f) => p(v.id, f)),
     x = (v, f) => c((g) => ({...g, [v]: !p(v, f)})),
     k = () => c(Object.fromEntries(A.map((v) => [v.id, !b])));
-  return o
-    ? a.jsxs("aside", {
-        ref: s.railRef,
-        className: "guide-rail",
-        "aria-label": "Hướng dẫn",
+  /**
+   * The guide used to be a permanent side rail that ate ~320px of the
+   * window. Now it is a single button that opens a floating dialog, so the
+   * video frame keeps the whole width until the user actually asks for help.
+   */
+  const [mo, setMo] = u.useState(!1);
+  u.useEffect(() => {
+    if (!mo) return;
+    const onKey = (e) => {
+      e.key === "Escape" && setMo(!1);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mo]);
+  /* Khi app yêu cầu mở hướng dẫn (nút "Gặp lỗi?", lệnh từ main) thì
+     bật hộp thoại lên, kèm mở thẻ "Gặp lỗi". */
+  u.useEffect(() => {
+    s.yeuCau && setMo(!0);
+  }, [s.yeuCau]);
+  return a.jsxs("div", {
+    ref: s.railRef,
+    className: "guide-launcher",
+    children: [
+      a.jsx("button", {
+        type: "button",
+        className: "guide-launcher-btn",
+        onClick: () => setMo(!0),
+        title: "Mở hướng dẫn",
+        "aria-haspopup": "dialog",
         children: [
-          a.jsxs("header", {
-            className: "guide-rail-head",
-            children: [
-              a.jsx("b", {children: "Hướng dẫn"}),
-              A.length > 1
-                ? a.jsx("button", {
-                    type: "button",
-                    className: "guide-rail-hetthe",
-                    onClick: k,
-                    title: b ? "Thu gọn tất cả thẻ" : "Mở tất cả thẻ",
-                    children: b ? "Thu hết" : "Mở hết",
-                  })
-                : null,
-              a.jsx("button", {
-                type: "button",
-                className: "guide-rail-hide",
-                onClick: () => l(!1),
-                title: "Ẩn để rộng khung video",
-                children: "Ẩn ▸",
-              }),
-            ],
-          }),
-          a.jsx("div", {
-            className: "guide-rail-body",
-            children:
-              A.length === 0
-                ? a.jsx("p", {
-                    className: "guide-rail-empty",
-                    children: "Chọn chế độ và tuỳ chọn ở cột trái — ghi chú liên quan hiện ở đây.",
-                  })
-                : A.map((v, f) => {
-                    const g = p(v.id, f);
-                    return a.jsxs(
-                      "article",
-                      {
-                        "data-guide-id": v.id,
-                        className: `guide-card guide-card--${v.kind}${g ? "" : " guide-card--gap"}`,
-                        children: [
-                          a.jsx("h4", {
-                            children: a.jsxs("button", {
+          a.jsx("span", {className: "guide-launcher-ico", "aria-hidden": "true", children: "?"}),
+          a.jsx("span", {children: "Hướng dẫn"}),
+          A.length > 0
+            ? a.jsx("span", {className: "guide-launcher-count", children: String(A.length)})
+            : null,
+        ],
+      }),
+      mo
+        ? a.jsx(
+            "div",
+            {
+              className: "guide-modal-backdrop",
+              onMouseDown: (e) => {
+                e.target === e.currentTarget && setMo(!1);
+              },
+            },
+            a.jsxs("div", {
+              className: "guide-modal",
+              role: "dialog",
+              "aria-modal": "true",
+              "aria-label": "Hướng dẫn",
+              children: [
+                a.jsxs("header", {
+                  className: "guide-modal-head",
+                  children: [
+                    a.jsx("div", {
+                      className: "guide-modal-title",
+                      children: [
+                        a.jsx("span", {className: "guide-modal-ico", "aria-hidden": "true", children: "?"}),
+                        a.jsx("b", {children: "Hướng dẫn"}),
+                      ],
+                    }),
+                    a.jsxs("div", {
+                      className: "guide-modal-tools",
+                      children: [
+                        A.length > 1
+                          ? a.jsx("button", {
                               type: "button",
-                              className: "guide-card-nut",
-                              "aria-expanded": g,
-                              "aria-controls": `guide-card-body-${v.id}`,
-                              onClick: () => x(v.id, f),
+                              className: "guide-modal-hetthe",
+                              onClick: k,
+                              title: b ? "Thu gọn tất cả thẻ" : "Mở tất cả thẻ",
+                              children: b ? "Thu hết" : "Mở hết",
+                            })
+                          : null,
+                        a.jsx("button", {
+                          type: "button",
+                          className: "guide-modal-close",
+                          onClick: () => setMo(!1),
+                          title: "Đóng (Esc)",
+                          "aria-label": "Đóng hướng dẫn",
+                          children: "✕",
+                        }),
+                      ],
+                    }),
+                  ],
+                }),
+                a.jsx("div", {
+                  className: "guide-modal-body",
+                  children:
+                    A.length === 0
+                      ? a.jsx("p", {
+                          className: "guide-rail-empty",
+                          children:
+                            "Chọn chế độ và tuỳ chọn ở cột trái — ghi chú liên quan hiện ở đây.",
+                        })
+                      : A.map((v, f) => {
+                          const g = p(v.id, f);
+                          return a.jsxs(
+                            "article",
+                            {
+                              "data-guide-id": v.id,
+                              className: `guide-card guide-card--${v.kind}${g ? "" : " guide-card--gap"}`,
                               children: [
-                                a.jsxs("span", {
-                                  className: "guide-card-chu",
+                                a.jsx("h4", {
+                                  children: a.jsxs("button", {
+                                    type: "button",
+                                    className: "guide-card-nut",
+                                    "aria-expanded": g,
+                                    "aria-controls": `guide-card-body-${v.id}`,
+                                    onClick: () => x(v.id, f),
+                                    children: [
+                                      a.jsxs("span", {
+                                        className: "guide-card-chu",
+                                        children: [
+                                          a.jsx("span", {
+                                            className: "guide-card-tag",
+                                            children:
+                                              v.kind === "warn"
+                                                ? "Lưu ý"
+                                                : v.kind === "chon"
+                                                  ? "Chọn cái nào?"
+                                                  : v.kind === "pick"
+                                                    ? "Bạn đang chọn"
+                                                    : "Cơ bản",
+                                          }),
+                                          a.jsx("span", {
+                                            className: "guide-card-title",
+                                            children: v.title,
+                                          }),
+                                        ],
+                                      }),
+                                      a.jsx("span", {
+                                        className: "guide-card-chevron",
+                                        "aria-hidden": "true",
+                                      }),
+                                    ],
+                                  }),
+                                }),
+                                a.jsxs("div", {
+                                  className: "guide-card-body",
+                                  id: `guide-card-body-${v.id}`,
+                                  hidden: !g,
                                   children: [
-                                    a.jsx("span", {
-                                      className: "guide-card-tag",
-                                      children:
-                                        v.kind === "warn"
-                                          ? "Lưu ý"
-                                          : v.kind === "chon"
-                                            ? "Chọn cái nào?"
-                                            : v.kind === "pick"
-                                              ? "Bạn đang chọn"
-                                              : "Cơ bản",
-                                    }),
-                                    a.jsx("span", {className: "guide-card-title", children: v.title}),
+                                    v.id === st && g
+                                      ? a.jsx(d0, {})
+                                      : a.jsx("p", {children: v.body}),
+                                    v.chon
+                                      ? a.jsx("ul", {
+                                          className: "guide-chon",
+                                          children: v.chon.map((d) =>
+                                            a.jsxs(
+                                              "li",
+                                              {
+                                                children: [
+                                                  a.jsx("b", {children: d.ten}),
+                                                  " — ",
+                                                  d.khi,
+                                                ],
+                                              },
+                                              d.ten,
+                                            ),
+                                          ),
+                                        })
+                                      : null,
                                   ],
                                 }),
-                                a.jsx("span", {className: "guide-card-chevron", "aria-hidden": "true"}),
                               ],
-                            }),
-                          }),
-                          a.jsxs("div", {
-                            className: "guide-card-body",
-                            id: `guide-card-body-${v.id}`,
-                            hidden: !g,
-                            children: [
-                              v.id === st && g ? a.jsx(d0, {}) : a.jsx("p", {children: v.body}),
-                              v.chon
-                                ? a.jsx("ul", {
-                                    className: "guide-chon",
-                                    children: v.chon.map((d) =>
-                                      a.jsxs(
-                                        "li",
-                                        {children: [a.jsx("b", {children: d.ten}), " — ", d.khi]},
-                                        d.ten,
-                                      ),
-                                    ),
-                                  })
-                                : null,
-                            ],
-                          }),
-                        ],
-                      },
-                      v.id,
-                    );
-                  }),
-          }),
-        ],
-      })
-    : a.jsx("aside", {
-        ref: s.railRef,
-        className: "guide-rail collapsed",
-        "aria-label": "Hướng dẫn",
-        children: a.jsxs("button", {
-          type: "button",
-          className: "guide-rail-toggle",
-          onClick: () => l(!0),
-          title: "Hiện hướng dẫn",
-          children: ["💡", a.jsx("span", {children: "Hướng dẫn"})],
-        }),
-      });
+                            },
+                            v.id,
+                          );
+                        }),
+                }),
+              ],
+            }),
+          )
+        : null,
+    ],
+  });
 }
 const V6 = [
     {
@@ -42523,6 +42684,13 @@ const V6 = [
       title: "Canh khung · logo và chữ",
       when: () => !0,
       body: "Mở Canh khung trong Cài đặt để đặt logo, chữ, vùng che trước khi tạo video. Kéo để di chuyển, kéo góc để đổi kích thước; bấm lớp để chỉnh màu, phông, độ đục hoặc xoá. Có phóng to cắt viền, lật hình, đổi khung/nền, tốc độ và nhạc nền. Sau khi tạo, dùng Canh khung & xuất lại để canh trên video nền sạch, tách/xoá đoạn và xuất bản mới, giữ bản trước; không cần gọi lại AI hoặc giọng đọc. Video tạo bằng bản app cũ cần tạo lại một lần để có nền sạch.",
+    },
+    {
+      id: "motion-bo-nho-ai",
+      kind: "base",
+      title: "Bộ nhớ hội thoại AI · bị ngắt vẫn chạy tiếp được",
+      when: () => !0,
+      body: "Mỗi câu hỏi app gửi cho AI đều được ghi lại kèm câu trả lời. Nếu lượt chạy bị ngắt giữa chừng (bấm Dừng, mất mạng, đóng app…), bấm Chạy tiếp thì app lấy lại đúng câu đã hỏi từ bộ nhớ thay vì hỏi AI lại từ đầu — nên không mất công, không tốn lượt dùng của AI. Bộ nhớ được giữ theo từng video và tự xoá khi video đã tạo xong hoàn toàn. Các phần đã dựng xong vẫn được giữ, nên Chạy tiếp chỉ làm tiếp phần đang dở.",
     },
     {
       id: "motion-chon-kho",
@@ -45730,14 +45898,18 @@ function p3({auth: n}) {
                       a.jsx("div", {
                         className: "hint",
                         children: n.entitlementsOk
-                          ? n.expiresAt
-                            ? `Gói Motion còn hạn đến ${new Date(n.expiresAt).toLocaleDateString("vi-VN")}`
-                            : "Gói Motion vĩnh viễn"
+                          ? `Gói ${(n.tier || "FREE").toUpperCase()} · ` +
+                            (n.expiresAt
+                              ? `còn hạn đến ${new Date(n.expiresAt).toLocaleDateString("vi-VN")}`
+                              : "vĩnh viễn")
                           : "Chưa kiểm tra được gói Motion.",
                       }),
                       a.jsx("div", {
                         className: "hint",
-                        children: "Các mẫu hiện tại đi kèm Hien-monitor, không thu phí riêng.",
+                        children:
+                          (n.tier || "FREE").toUpperCase() === "FREE"
+                            ? "Gói miễn phí dùng thử: chỉ mở được các mẫu có sẵn và kho hoạt hình thư viện."
+                            : "Gói trả phí: mở được toàn bộ mẫu.",
                       }),
                     ],
                   }),

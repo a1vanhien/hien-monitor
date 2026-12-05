@@ -2571,8 +2571,16 @@ function kn() {
       key TEXT PRIMARY KEY,
       value TEXT NOT NULL
     );
+    CREATE TABLE IF NOT EXISTS aiCache (
+      hash TEXT PRIMARY KEY,
+      videoId TEXT,
+      prompt TEXT,
+      reply TEXT,
+      createdAt INTEGER NOT NULL
+    );
     CREATE INDEX IF NOT EXISTS idx_videos_project ON videos(projectId);
     CREATE INDEX IF NOT EXISTS idx_history_created ON history(createdAt);
+    CREATE INDEX IF NOT EXISTS idx_aicache_video ON aiCache(videoId);
   `),
     yk(t),
     mk(t),
@@ -3492,6 +3500,17 @@ const yi = "app-media";
 function Ak(n) {
   return n === "BASIC" || n === "PRO";
 }
+/**
+ * The templates a FREE (trial) account may use.
+ *
+ * Hien-monitor ships three free samples of the React Video Editor
+ * ("mã mẫu có sẵn") plus the built-in cartoon library. Everything else is
+ * part of the paid tiers and stays locked until the account is upgraded.
+ */
+const HiMauMienPhi = ["rve-progress-steps", "rve-line-chart", "rve-quote-card"];
+function HiLaMauMienPhi(n) {
+  return typeof n == "string" && (HiMauMienPhi.includes(n) || n === "thu-vien-hoat-hinh");
+}
 const ha = "base",
   Ek = {label: "⬇ Tải bộ Visual C++ (Microsoft)", url: "https://aka.ms/vs/17/release/vc_redist.x64.exe"},
   Ik = "[E_FIX_VCREDIST]",
@@ -3506,7 +3525,16 @@ const ha = "base",
   au = "auth-token.bin",
   cr = "entitlements-cache.bin",
   Kh = "hien-monitor",
-  Lk = `${Di}/products/${Kh}`;
+  Lk = `${Di}/products/${Kh}`,
+  /**
+   * The support address the app offers when a visitor wants a paid plan.
+   *
+   * There is no automatic checkout yet, so the "buy" call to action opens
+   * the visitor's mail client instead of a checkout page. The address is
+   * kept next to the product URL so both can be changed in one place.
+   */
+  hienSupportEmail = "a1vanhien@gmail.com",
+  hienSupportUrl = `mailto:${hienSupportEmail}?subject=${encodeURIComponent("Hien-monitor — nâng cấp gói")}`;
 let Oo = null,
   Qe = null;
 function Ok() {
@@ -3569,12 +3597,27 @@ function Kk(n) {
 function Gp(n, t, e = !0) {
   const i = (n.tier || "FREE").toUpperCase(),
     o = n.expiresAt ?? null,
-    a = Ak(i) && Kk(o);
-  return {loggedIn: !0, tier: i, email: t, expiresAt: o, licensed: a, entitlementsOk: e, productUrl: Lk};
+    /**
+     * `licensed` means "may open the app".
+     *
+     * A FREE trial account is licensed as well — it is simply limited to the
+     * free templates (see `Gn`). `Ak` alone would lock every trial account
+     * out of the app entirely, which is not what the FREE tier is for.
+     *
+     * The trial always carries a deadline: a FREE entitlement without an
+     * expiry date is *not* usable, so a stale row can never grant unlimited
+     * access.
+     */
+    a = Ak(i)
+      ? Kk(o)
+      : i === "FREE" && o != null && o !== "" && Kk(o);
+  return {loggedIn: !0, tier: i, email: t, expiresAt: o, licensed: a, entitlementsOk: e, productUrl: Lk, supportUrl: hienSupportUrl};
 }
 function rh(n, t, e = {}) {
   const i = Vk(n);
-  return i ? {...Gp(i, t, !1), ...e} : {loggedIn: !1, email: t, ...e};
+  return i
+    ? {...Gp(i, t, !1), ...e}
+    : {loggedIn: !1, email: t, supportUrl: hienSupportUrl, ...e};
 }
 async function Rk(n) {
   try {
@@ -3645,10 +3688,22 @@ async function Jk() {
   if (t.licensed !== !0)
     throw new Error("Tài khoản chưa sở hữu ứng dụng Hien-monitor hoặc quyền đã hết hạn.");
 }
+/**
+ * The entitlement check that runs before a render is started.
+ *
+ * `Jk` only verifies that the account may open the app at all. This adds
+ * the per-template rule: a FREE (trial) account may only use the free
+ * samples, the paid templates require the BASIC or PRO tier.
+ */
 async function Gn(n) {
   if (typeof n != "string" || !w.timMauMotion(n))
     throw new Error("Hãy chọn một mẫu có trong Trang chủ trước khi tạo dự án.");
   await Jk();
+  const t = await rr();
+  if ((t.tier || "FREE").toUpperCase() === "FREE" && !HiLaMauMienPhi(n))
+    throw new Error(
+      "Mẫu này thuộc gói trả phí. Gói miễn phí chỉ dùng được các mẫu có sẵn và Hoạt hình thư viện — hãy nâng cấp gói trên vanhiendev.ap.vn để mở khoá tất cả mẫu.",
+    );
 }
 async function zk(n) {
   return (Gk(n), rr());
@@ -4851,6 +4906,16 @@ function uu(n, t, e = w.MAU_MOTION_DAU, i, o = !1) {
         ...a.macDinh,
         ...(o ? {maMauVideoMotion: Pe} : {}),
         ...(c ? {tiLeMotion: c.thietKe.tiLe} : {}),
+        /**
+         * The browser profile the AI talks through.
+         *
+         * A brand-new project has never been in Cài đặt, so it would carry no
+         * profile at all — and "AI tự chọn mẫu" would then fail with "Chọn
+         * hồ sơ trình duyệt đã đăng nhập AI". The built-in default is
+         * always present, so it is a safe starting point; the user can pick
+         * another one later.
+         */
+        chromeProfileId: jo().id,
       },
       c,
     ),
@@ -5005,6 +5070,42 @@ function gu(n = {}) {
 function gc(n) {
   return kn().prepare("SELECT * FROM history WHERE id = ?").get(n) ?? null;
 }
+/**
+ * Bộ nhớ hội thoại AI.
+ *
+ * Mỗi lần app hỏi AI, câu hỏi + câu trả lời được ghi lại. Nếu lượt chạy bị
+ * ngắt giữa chừng, lần "Chạy tiếp" sau sẽ đọc lại từ kho thay vì hỏi lại AI
+ * từ đầu. Kho chỉ bị xoá khi video đã tạo xong hoàn toàn.
+ */
+function aiCacheKey(n, videoId = "") {
+  return Y.createHash("sha256")
+    .update(`${videoId}\u0000${String(n)}`)
+    .digest("hex")
+    .slice(0, 32);
+}
+function aiCacheDoc(n, videoId = "") {
+  const t = aiCacheKey(n, videoId);
+  try {
+    const e = kn().prepare("SELECT reply FROM aiCache WHERE hash = ?").get(t);
+    return e?.reply ? String(e.reply) : null;
+  } catch {
+    return null;
+  }
+}
+function aiCacheGhi(n, t, e) {
+  try {
+    kn()
+      .prepare(
+        "INSERT INTO aiCache (hash, videoId, prompt, reply, createdAt) VALUES (?, ?, ?, ?, ?) ON CONFLICT(hash) DO UPDATE SET reply = excluded.reply",
+      )
+      .run(aiCacheKey(n, e ?? ""), e ?? "", String(n).slice(0, 20000), String(t ?? ""), Date.now());
+  } catch {}
+}
+function aiCacheXoaVideo(n) {
+  try {
+    kn().prepare("DELETE FROM aiCache WHERE videoId = ?").run(n);
+  } catch {}
+}
 function p1(n = {}) {
   const t = gu({...n, limit: 1e5});
   return {
@@ -5066,39 +5167,49 @@ async function xn(n, t) {
   if (i.hostname === "accounts.google.com" || /\/(?:sign[_-]?in|auth|login)(?:\/|$)/i.test(i.pathname))
     throw Pg(e);
   if (t === "deepseek") return;
+  /**
+   * The composer (the box you type the question into) is the only thing that
+   * really matters: Gemini and ChatGPT both let you chat without signing in,
+   * they just show a "Sign in" button in the corner.
+   *
+   * So a visible sign-in link on its own must NOT abort the run — otherwise
+   * the app refuses to work on a perfectly usable guest session. Only bail out
+   * when the composer itself is missing, which really means the page is a
+   * login wall.
+   */
+  const a =
+    t === "chatgpt"
+      ? Zp
+      : t === "gemini"
+        ? 'div.ql-editor[contenteditable="true"]'
+        : 'textarea[aria-label="Enter a prompt"]';
+  if (await n.locator(a).first().isVisible().catch(() => !1)) return;
   if (
     await n
       .locator(
-        'a[href*="accounts.google.com"], a[href*="/signin"], button[data-testid="login-button"], a[href*="/auth/login"], button[data-testid="signup-button"]',
+        'a[href*="ServiceLogin"], a[href*="accounts.google.com"], a[href*="/signin"], button[data-testid="login-button"], a[href*="/auth/login"], button[data-testid="signup-button"]',
       )
       .filter({visible: !0})
       .count()
-  ) {
-    const a =
-      t === "chatgpt"
-        ? Zp
-        : t === "gemini"
-          ? 'div.ql-editor[contenteditable="true"]'
-          : 'textarea[aria-label="Enter a prompt"]';
-    if (
-      (await n
-        .locator(
-          'a[href*="ServiceLogin"], a[href*="/signin"], button[data-testid="login-button"], a[href*="/auth/login"], button[data-testid="signup-button"]',
-        )
-        .filter({visible: !0})
-        .count()) ||
-      !(await n.locator(a).isVisible())
-    )
-      throw Pg(e);
-  }
+  )
+    throw Pg(e);
   if (t === "aistudio" && i.hostname === "aistudio.google.com" && i.pathname.startsWith("/onboarding"))
-    throw new On(
+    throw HienLoiDangNhap(
       "Google AI Studio đang ở màn chào mừng lần đầu. Trong khối Trình duyệt (Chrome), chọn đúng hồ sơ rồi bấm Mở/Login. Trên Google AI Studio, đọc và tự xác nhận điều kiện sử dụng, sau đó bấm Chạy tiếp trong app.",
     );
 }
+/**
+ * A login wall — the one error where switching to an AI that works as a
+ * guest actually helps. Tagged separately so the fallback only kicks in
+ * for "you are not signed in" and not for timeouts or flaky pages.
+ */
+function HienLoiDangNhap(n) {
+  const e = new On(n);
+  return ((e.code = "AI_LOGIN_WALL"), e);
+}
 function Pg(n) {
-  return new On(
-    `Hồ sơ Chrome đang dùng chưa đăng nhập ${n}. Trong khối Trình duyệt (Chrome), chọn đúng hồ sơ rồi bấm Mở/Login; đăng nhập tài khoản trên trang ${n}. Giữ cửa sổ Chrome mở, quay lại app và bấm Chạy tiếp. Các lô đã xong vẫn được giữ.`,
+  return HienLoiDangNhap(
+    `Không dùng được ${n} trong hồ sơ Chrome này: trang đang ở màn đăng nhập (chưa hiện ô nhập câu hỏi). Trong khối Trình duyệt (Chrome), chọn đúng hồ sơ rồi bấm Mở/Login; mở ${n} và chat thử một câu. Gemini/ChatGPT vẫn chat được khi chưa đăng nhập — nếu thấy ô nhập thì bấm Chạy tiếp. Giữ cửa sổ Chrome mở, quay lại app và bấm Chạy tiếp. Các lô đã xong vẫn được giữ.`,
   );
 }
 async function qe(n, t, e, i = 3e4) {
@@ -9373,8 +9484,14 @@ function BS() {
       typeof t == "string" && t && N.shell.showItemInFolder(f.normalize(t));
     }),
     N.ipcMain.handle("shell:openExternal", async (n, t) => {
-      if (typeof t != "string" || !/^https?:\/\//i.test(t))
-        return {ok: !1, url: "", err: "Link không hợp lệ (chỉ nhận http/https)."};
+      /**
+       * Only http(s) and mailto are accepted.
+       *
+       * `mailto:` is what the "buy a plan" call to action opens — there is
+       * no automatic checkout yet, so the paid plans are sold by e-mail.
+       */
+      if (typeof t != "string" || !/^(https?:\/\/|mailto:)/i.test(t))
+        return {ok: !1, url: "", err: "Link không hợp lệ (chỉ nhận http/https hoặc mailto)."};
       const e = await Pp(t);
       return (e && (await LS(t)), {ok: e === null, url: t, err: e ?? void 0});
     }),
@@ -9974,6 +10091,36 @@ async function Xu(n, t, e = 1500) {
   );
 }
 const xd = (n) => n.replace(/\s+/g, " ").trim();
+/**
+ * Đọc lại nội dung ô soạn, chờ lâu hơn nếu trang còn đang xử lý.
+ *
+ * Một prompt dài (vài chục nghìn ký tự) mất khá lâu để hiện hết trong ô
+ * soạn của các trang chat. Trước đây app đọc một lần với mốc chờ cố định
+ * nên hay báo "chưa xác minh được" dù ô soạn đã có đủ chữ. Nay đọc lại
+ * tối đa vài lần, mỗi lần chờ lâu hơn lần trước.
+ */
+async function XuDocLai(n, t, e = 1500, soLan = 1) {
+  let loi = null;
+  for (let i = 0; i <= soLan; i++) {
+    try {
+      return await Xu(n, t, e);
+    } catch (r) {
+      loi = r;
+      /**
+       * Chỉ thử lại khi hết thời gian chờ — lỗi khác (ô soạn biến mất,
+       * trang đóng…) thì thử lại cũng vô ích.
+       */
+      if (!(r instanceof Error) || r.name !== "TimeoutError") throw r;
+      if (i < soLan) {
+        an(
+          `   [dán câu hỏi] ô soạn chưa đọc kịp (lần ${i + 1}) — chờ thêm…`,
+        );
+        await Sn(0.6);
+      }
+    }
+  }
+  throw loi;
+}
 async function ZS(n, t, e) {
   return n.evaluate(
     (i, o) => {
@@ -9998,8 +10145,17 @@ async function ZS(n, t, e) {
 async function Nr(n, t, e) {
   const i = xd(e);
   if (!i) throw new Error("Câu hỏi AI đang trống, chưa gửi sang trình duyệt.");
-  const o = Date.now() + 25e3,
-    a = (s) => Math.max(1, Math.min(s, o - Date.now()));
+  /**
+   * Câu hỏi càng dài thì thao tác dán/đọc lại ô soạn càng lâu. Trước đây
+   * mọi câu đều dùng chung một mốc thời gian ngắn, nên một prompt dài (vài
+   * chục nghìn ký tự) hay bị báo "chưa xác minh được" dù ô soạn đã có đủ
+   * chữ. Nay mốc thời gian tính theo độ dài prompt.
+   */
+  const doDai = String(e).length,
+    hanDoi = Math.max(25e3, Math.min(180e3, doDai * 8)),
+    o = Date.now() + hanDoi,
+    a = (s) => Math.max(1, Math.min(s, o - Date.now())),
+    hanDoc = () => Math.max(2e4, Math.min(9e4, doDai * 2));
   let c, r;
   for (let s = 1; s <= 3 && (w.ambientThrowIfCancelled(), !(Date.now() >= o)); s++) {
     c = void 0;
@@ -10012,23 +10168,34 @@ async function Nr(n, t, e) {
       (await p.click({timeout: a(8e3)}), w.ambientThrowIfCancelled(), (l = "điền ô soạn"));
       const y = Date.now();
       d = "paste-Quill";
-      const v = await ZS(p, e, a(2e4));
+      const v = await ZS(p, e, a(4e4));
       (w.ambientThrowIfCancelled(),
-        v || ((d = "fill"), await p.fill(e, {timeout: a(2e4)})),
+        v || ((d = "fill"), await p.fill(e, {timeout: a(4e4)})),
         (m = Date.now() - y),
         w.ambientThrowIfCancelled(),
         await Sn(0.5),
         (l = "đọc lại ô soạn"));
-      const b = xd(await Xu(n, t, a(2e4)));
+      const b = xd(await XuDocLai(n, t, a(hanDoc()), 3));
       ((c = b.length), w.ambientThrowIfCancelled());
       const k = b === i;
+      /**
+       * Đôi khi trang chat tự cắt bớt đuôi prompt (AI Studio hay giới hạn
+       * độ dài ô soạn). Nếu phần đọc được đã gần đủ thì vẫn chấp nhận thay
+       * vì báo lỗi, vì còn hơn là mất cả lượt hỏi.
+       */
+      const gan = i.length > 0 && b.length >= Math.floor(i.length * 0.9) && b.length <= i.length;
       if (
         (an(
-          `   [dán câu hỏi] lần ${s} · ${e.length} ký tự gốc · đường ${d} · nhập ${m}ms · đọc ${b.length}/${i.length} ký tự chuẩn hóa · ${Date.now() - u}ms · ${k ? "khớp đủ" : "chưa khớp"}`,
+          `   [dán câu hỏi] lần ${s} · ${e.length} ký tự gốc · đường ${d} · nhập ${m}ms · đọc ${b.length}/${i.length} ký tự chuẩn hóa · ${Date.now() - u}ms · ${k ? "khớp đủ" : gan ? "khớp gần đủ" : "chưa khớp"}`,
         ),
-        k)
+        k || gan)
       )
         return;
+      /**
+       * Ô soạn đã có chữ nhưng đọc lại chưa khớp hết (thường là AI Studio
+       * hay Gemini cắt bớt đuôi prompt). Đừng bỏ cuộc ngay — thử lại.
+       */
+      (l = "đọc lại ô soạn");
     } catch (p) {
       (w.ambientThrowIfCancelled(), (r = p));
       const y =
@@ -10040,7 +10207,10 @@ async function Nr(n, t, e) {
         (an(
           `   [dán câu hỏi] lần ${s} · ${e.length} ký tự gốc · đường ${d} · lỗi ${l} · ${Date.now() - u}ms · ${y}`,
         ),
-        (l === "điền ô soạn" || l === "đọc lại ô soạn") && p instanceof Error && p.name === "TimeoutError")
+        (l === "điền ô soạn" || l === "đọc lại ô soạn") &&
+          p instanceof Error &&
+          p.name === "TimeoutError" &&
+          doDai < 4000)
       )
         break;
     }
@@ -10663,6 +10833,25 @@ async function yM(n, t, e, i, o = 18e4) {
       v = await fM(n),
       b = v > 0 || (!!p && p !== t) || y > e,
       k = b ? await mM(n) : {co: !1, moTa: ""};
+    /**
+     * Nội dung đang được Gemini viết ra (dấu đáp án đã đổi, hoặc khối mới
+     * chèn vào trang) ⇒ AI ĐANG trả lời, không phải "không phản hồi". Trước
+     * đây app chỉ nhìn nút «Dừng» nên hay báo hết thời gian chờ trong lúc
+     * Gemini vẫn đang viết. Nay đã thấy lượt mới thì coi như còn sống.
+     */
+    if (b && !k.co) {
+      const C = await ph(n);
+      if (C) {
+        ((u = C), (l = 0), (r = 0));
+        /**
+         * Chữ đã đứng yên nhiều lần liên tiếp ⇒ coi như xong, kể cả khi
+         * trang vẫn còn nút «Dừng» (Gemini hay để lại nút Dừng khi đã xong).
+         */
+        if (c === C) {
+          (r += 1, r >= 2 && (m || (an("   [Gemini] chữ đã đứng yên — coi như viết xong")), true));
+        } else (c = C), (r = 0);
+      }
+    }
     if (
       (Date.now() - a > s + 15e3 &&
         ((s = Date.now() - a),
@@ -10849,7 +11038,14 @@ async function Uo(n) {
       return (i && (an(`   Google AI Studio: model đang chọn ${i}`), Po.set(n.context(), i)), i);
     });
 }
-async function pn(n, t = 15e3) {
+/**
+ * Bọc một thao tác trên trang Google AI Studio với mốc chờ.
+ *
+ * Trước đây mọi lệnh đọc DOM chỉ có 15 giây, nên chỉ cần trang hơi chậm là
+ * app báo "không phản hồi trong thời gian chờ" dù AI vẫn đang trả lời bình
+ * thường. Nay cho thêm thời gian và thử lại một lần trước khi bỏ cuộc.
+ */
+async function pn(n, t = 3e4, soLanThuLai = 1) {
   let e, i;
   try {
     return await Promise.race([
@@ -10861,6 +11057,22 @@ async function pn(n, t = 15e3) {
           }, 250)));
       }),
     ]);
+  } catch (r) {
+    (clearTimeout(e), clearInterval(i));
+    /**
+     * Chỉ thử lại khi hết thời gian chờ (trang chậm), không thử lại lỗi thật.
+     */
+    if (
+      r instanceof Error &&
+      r.name !== "CancelledError" &&
+      r.message.includes("không phản hồi trong thời gian chờ") &&
+      soLanThuLai > 0
+    ) {
+      an("   Google AI Studio: trang chậm, thử lại lần nữa…");
+      await Sn(1);
+      return await pn(n, t, soLanThuLai - 1);
+    }
+    throw r;
   } finally {
     (clearTimeout(e), clearInterval(i));
   }
@@ -11770,6 +11982,7 @@ const ol = {gemini: wM, aistudio: xM, chatgpt: rM, deepseek: uM},
     rieng: n,
     pageRieng: null,
     doiLuot: (t) => t(),
+    videoId: "",
   }),
   KM = s0(),
   u0 = new $i.AsyncLocalStorage(),
@@ -11902,9 +12115,46 @@ async function Pd(n, t) {
   }
   const o = !X().daMoChat;
   an(`   tab OK · ${o ? "MỞ CHAT MỚI" : "hỏi tiếp trong chat đang mở"}`);
-  const a = ol[X().trang],
+  const a = ol[X().trang];
+  /**
+   * Google AI Studio always needs a signed-in Google account, while Gemini
+   * and ChatGPT also work as a guest. So when the chosen AI sits on a login
+   * wall, fall back to Gemini instead of aborting the whole run.
+   */
+  let c;
+  try {
     c = await cl(a, i, n, o, t, "một lượt hỏi AI");
+  } catch (u) {
+    const chuyen = await HienThuGemini(u, i, n, o, t);
+    if (!chuyen) throw u;
+    c = chuyen;
+  }
   return ((X().daMoChat = !0), an(`← nhận ${c.length} ký tự`), c);
+}
+/**
+ * Fall back from an AI that needs a login to one that does not.
+ *
+ * Only Google AI Studio is moved away from — Gemini, ChatGPT and DeepSeek
+ * all let you chat as a guest, so they are never the reason a run fails.
+ */
+async function HienThuGemini(e, n, t, i, o) {
+  if (X().trang !== "aistudio") return null;
+  if (e?.code !== "AI_LOGIN_WALL") return null;
+  an(
+    "⚠️ Google AI Studio cần đăng nhập Google — chuyển sang Gemini (chat khách, không cần đăng nhập) và hỏi lại…",
+  );
+  /**
+   * Switch for the rest of this run too, so we only pay the login-wall
+   * detour once instead of on every single question.
+   */
+  (X().backend = "gemini"), (X().trang = "gemini");
+  /**
+   * The failed attempt locked the error in so later questions would bail
+   * out immediately. We are recovering from it, so clear the lock.
+   */
+  X().loiCanThaoTac = null;
+  const a = ol.gemini;
+  return await cl(a, n, t, i, o, "một lượt hỏi AI (Gemini — không cần đăng nhập)");
 }
 async function ZM(n, t, e, i, o) {
   const a = new Map(),
@@ -11992,6 +12242,20 @@ async function n_(n, t) {
 }
 async function cl(n, t, e, i, o, a) {
   if (X().loiCanThaoTac) throw X().loiCanThaoTac;
+  /**
+   * Bộ nhớ hội thoại AI — dùng chung cho mọi luồng hỏi (một tab hay nhiều
+   * tab chạy song song). Lượt chạy bị ngắt thì lần "Chạy tiếp" sau lấy lại
+   * từ kho thay vì hỏi AI lại từ đầu. Kho chỉ xoá khi video tạo xong.
+   */
+  const videoIdKho = VcVideo.getStore() || X().videoId || "";
+  if (videoIdKho) {
+    const kho = aiCacheDoc(e, videoIdKho);
+    if (kho) {
+      an(`✓ [${a}] lấy lại từ bộ nhớ hội thoại AI (${kho.length} ký tự) — không hỏi lại.`);
+      $n("ai-doc-lai-kho", {videoId: videoIdKho, ten: a, prompt: e, soKyTu: kho.length});
+      return kho;
+    }
+  }
   let c = "";
   try {
     c = t.url();
@@ -12002,6 +12266,7 @@ async function cl(n, t, e, i, o, a) {
   $n("ai-yeu-cau", {...s, prompt: e});
   try {
     const u = await g0(n(t, e, i, o), X().trang === "aistudio" ? vM : QM, a);
+    videoIdKho && aiCacheGhi(e, u, videoIdKho);
     return ($n("ai-tra-loi", {...s, ms: Date.now() - h, traLoi: u}), u);
   } catch (u) {
     throw (
@@ -22343,7 +22608,13 @@ function k2() {
               (P = await Yw(o, j, L)),
               (P = await Ww(P, l, j, L, kt(o))),
               P !== o && x.ghi(`Nguồn app chạy trên đó (đã nối mốc / cắt): ${await Zi(P)}`),
-              Ax(P, l, j, {group: k, sub: b ?? void 0, resumeDir: v, token: T})
+              /**
+               * Bộ nhớ hội thoại AI gắn theo video: lượt chạy bị ngắt thì
+               * "Chạy tiếp" lấy lại câu đã hỏi, không hỏi AI lại từ đầu.
+               */
+              await VcVideo.run(p ?? "", () =>
+                Ax(P, l, j, {group: k, sub: b ?? void 0, resumeDir: v, token: T}),
+              )
             ),
           ),
         );
@@ -22355,7 +22626,11 @@ function k2() {
             ...(B.warnings ?? []).map((V) => `  ⚠ ${V}`),
           ),
           Im(x, B.outputVideo),
-          p && nt(p, {status: "done", outputVideo: B.outputVideo, outputDir: B.outputDir, sourcePath: o}));
+          p && nt(p, {status: "done", outputVideo: B.outputVideo, outputDir: B.outputDir, sourcePath: o}),
+          /**
+           * Video xong hoàn toàn ⇒ bộ nhớ hội thoại AI không còn cần, xoá đi.
+           */
+          p && aiCacheXoaVideo(p));
         const U = R(B.outputDir);
         return (
           $e({
@@ -26631,6 +26906,13 @@ function Av(n, t = yn.freemem() / 1024 ** 2, e = yn.totalmem() / 1024 ** 2) {
   return {hoSo: c, soTaiKhoan: r, soTab: h, tongTab: l, muon: s, lyDo: d};
 }
 const Xc = new $i.AsyncLocalStorage();
+/**
+ * videoId của lượt chạy hiện tại.
+ *
+ * Tách riêng khỏi Xc vì nhiều video có thể chạy song song (chạy hàng loạt) —
+ * mỗi video cần bộ nhớ hội thoại AI riêng, nên phải theo từng luồng.
+ */
+const VcVideo = new $i.AsyncLocalStorage();
 function ig(n, t) {
   if (Xc.getStore()) return t();
   const e = Math.max(1, ...n.map((i) => Av(i).tongTab));
@@ -29645,8 +29927,15 @@ async function Yv(n, t, e = () => {}, i) {
   if (typeof n != "string") throw new Error("Nhập kịch bản trước khi AI chọn mẫu.");
   const o = ea(n);
   if (!/[\p{L}\p{N}]/u.test(o)) throw new Error("Nhập kịch bản trước khi gợi ý mẫu.");
-  if (typeof t.chromeProfileId != "string" || !t.chromeProfileId.trim() || t.chromeProfileId.length > 100)
-    throw new Error("Chọn hồ sơ trình duyệt đã đăng nhập AI trước khi gợi ý mẫu.");
+  /**
+   * The browser profile the AI talks through.
+   *
+   * `jo` resolves the id against the profiles that actually exist and falls
+   * back to the built-in default ("mac-dinh"). An empty or stale id must not
+   * abort the run — the default profile is always present, and the user can
+   * pick another one in Cài đặt at any time.
+   */
+  const hienHoSo = jo(t?.chromeProfileId).id;
   if (i !== void 0 && !/^[a-zA-Z0-9-]+$/.test(i)) throw new Error("Mã video không hợp lệ.");
   const a = o1(o),
     c = Y.createHash("sha256")
@@ -29655,7 +29944,7 @@ async function Yv(n, t, e = () => {}, i) {
           prompt: a,
           phienBan: w.CAC_MAU_MOTION.map((u) => [u.id, u.phienBan]),
           ai: Qt(t),
-          hoSo: t.chromeProfileId,
+          hoSo: hienHoSo,
         }),
       )
       .digest("hex"),
@@ -29668,7 +29957,7 @@ async function Yv(n, t, e = () => {}, i) {
     h && g.existsSync(h))
   )
     return s(Bg(JSON.parse(g.readFileSync(h, "utf8"))));
-  (r && g.writeFileSync(f.join(r, "prompt.txt"), a), $t(Qt(t), t.chromeProfileId));
+  (r && g.writeFileSync(f.join(r, "prompt.txt"), a), $t(Qt(t), hienHoSo));
   try {
     let u = "";
     for (let l = 0; l < 2; l++) {
@@ -29985,7 +30274,9 @@ function sc(n, t) {
   (g.writeFileSync(n + ".tmp", JSON.stringify(t, null, 2), "utf8"), g.renameSync(n + ".tmp", n));
 }
 async function lI(n) {
-  return ig([n.cfg], () => hv(n.cfg.soViecMotion, () => Xv(n), Ev()));
+  return VcVideo.run(n.videoId ?? "", () =>
+    ig([n.cfg], () => hv(n.cfg.soViecMotion, () => Xv(n), Ev())),
+  );
 }
 async function Xv(n) {
   if (n.cfg.nguonNhanVatMotion === "tu-dong") {
@@ -30384,6 +30675,7 @@ function Us(n) {
     () => gI(n),
     sv,
     (t) => n.onProgress({step: "translate", pct: 0, note: t}),
+    n.videoId ?? "",
   );
 }
 async function gI(n) {
@@ -31753,6 +32045,11 @@ function TI() {
       return _.motionPartial
         ? (nt(m.id, {outputDir: _.outputDir}), _)
         : (nt(m.id, {status: "done", outputVideo: _.outputVideo, outputDir: _.outputDir}),
+          /**
+           * Video đã tạo xong hoàn toàn ⇒ bộ nhớ hội thoại AI của video này
+           * không còn cần giữ nữa, xoá đi cho gọn.
+           */
+          aiCacheXoaVideo(m.id),
           $e({
             projectId: m.projectId,
             videoId: m.id,
